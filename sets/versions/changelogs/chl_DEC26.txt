@@ -1,4 +1,19 @@
-﻿VERSION 2 CHANGELOG
+﻿VERSION 3 CHANGELOG
+====================
+
+front face added.
+back face added.
+
+
+Legend's Aspect
+rules_text: Enchant creature
+Whenever enchanted creature deals combat damage to a player, you create that many 1/1 white Goat creature tokens.
+Umbra armor [i](If enchanted creature would be destroyed, instead remove all damage from it and destroy this Aura.)[/i] => Enchant creature
+Whenever enchanted creature deals combat damage to a player, you create that many 1/1 white Goat creature tokens.
+Umbra armor [i](If enchanted permanent would be destroyed, instead remove all damage from it and destroy this Aura.)[/i]
+
+
+VERSION 2 CHANGELOG
 ====================
 
 
