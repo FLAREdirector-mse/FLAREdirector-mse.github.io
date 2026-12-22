@@ -1524,7 +1524,7 @@
         "number": 84,
         "shape": "fuse split",
         "set": "DEC24",
-        "rotated": false,
+        "rotated": true,
         "position": ""
     },
     {
@@ -3765,7 +3765,7 @@
         "number": 440,
         "shape": "normal split",
         "set": "DEC24",
-        "rotated": false,
+        "rotated": true,
         "position": ""
     },
     {
@@ -4146,7 +4146,7 @@
         "number": 391,
         "shape": "normal split",
         "set": "DEC24",
-        "rotated": false,
+        "rotated": true,
         "position": ""
     },
     {

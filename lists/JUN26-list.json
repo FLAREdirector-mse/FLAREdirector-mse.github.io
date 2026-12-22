@@ -490,7 +490,7 @@
         "number": 0,
         "shape": "battle split",
         "set": "JUN26",
-        "rotated": false,
+        "rotated": true,
         "position": ""
     },
     {
@@ -530,7 +530,7 @@
         "number": 0,
         "shape": "battle split",
         "set": "JUN26",
-        "rotated": false,
+        "rotated": true,
         "position": ""
     },
     {
@@ -768,7 +768,7 @@
         "number": 0,
         "shape": "battle split",
         "set": "JUN26",
-        "rotated": false,
+        "rotated": true,
         "position": ""
     },
     {
@@ -1463,7 +1463,7 @@
         "number": 0,
         "shape": "class split",
         "set": "JUN26",
-        "rotated": false,
+        "rotated": true,
         "position": ""
     },
     {
@@ -1535,7 +1535,7 @@
         "number": 0,
         "shape": "battle split",
         "set": "JUN26",
-        "rotated": false,
+        "rotated": true,
         "position": ""
     },
     {
@@ -2070,7 +2070,7 @@
         "number": 0,
         "shape": "fuse split",
         "set": "JUN26",
-        "rotated": false,
+        "rotated": true,
         "position": ""
     },
     {
@@ -2132,7 +2132,7 @@
         "number": 0,
         "shape": "battle split",
         "set": "JUN26",
-        "rotated": false,
+        "rotated": true,
         "position": ""
     },
     {
@@ -2368,7 +2368,7 @@
         "number": 0,
         "shape": "battle split",
         "set": "JUN26",
-        "rotated": false,
+        "rotated": true,
         "position": ""
     },
     {
@@ -2664,7 +2664,7 @@
         "number": 0,
         "shape": "battle split",
         "set": "JUN26",
-        "rotated": false,
+        "rotated": true,
         "position": ""
     },
     {
@@ -2856,7 +2856,7 @@
         "number": 0,
         "shape": "fuse split",
         "set": "JUN26",
-        "rotated": false,
+        "rotated": true,
         "position": ""
     },
     {
@@ -3298,7 +3298,7 @@
         "number": 0,
         "shape": "fuse split",
         "set": "JUN26",
-        "rotated": false,
+        "rotated": true,
         "position": ""
     },
     {

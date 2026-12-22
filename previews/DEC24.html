@@ -436,7 +436,7 @@
 				<div class="container"><img loading="lazy" data-alt_src="sets\DEC24-files\img\201_Unfortunate Accident_back.jpg" alt="sets\DEC24-files\img\201_Unfortunate Accident_front.jpg" id="DEC24_201_Unfortunate Accident" data-flag="@XD" onclick="openSidebar('DEC24_201_Unfortunate Accident',false)"><button class="flip-btn" onclick="imgFlip('DEC24_201_Unfortunate Accident')"></button></div>
 				<div class="container"><img loading="lazy" alt="sets\DEC24-files\img\234_Goblin Bombardier.jpg" id="DEC24_234_Goblin Bombardier" data-flag="@X" onclick="openSidebar('DEC24_234_Goblin Bombardier',false)"></div>
 				<div class="container"><img loading="lazy" alt="sets\DEC24-files\img\285_Fecundate.jpg" id="DEC24_285_Fecundate" data-flag="@X" onclick="openSidebar('DEC24_285_Fecundate',false)"></div>
-				<div class="container"><img loading="lazy" alt="sets\DEC24-files\img\84_Drangleic Castle.jpg" id="DEC24_84_Drangleic Castle" data-flag="@X" onclick="openSidebar('DEC24_84_Drangleic Castle',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DEC24-files\img\84_Drangleic Castle.jpg" id="DEC24_84_Drangleic Castle" data-flag="@X" onclick="openSidebar('DEC24_84_Drangleic Castle',true)"></div>
 				<div class="container"><img loading="lazy" alt="sets\DEC24-files\img\122_Multiboost.jpg" id="DEC24_122_Multiboost" data-flag="@X" onclick="openSidebar('DEC24_122_Multiboost',false)"></div>
 				<div class="container"><img loading="lazy" alt="sets\DEC24-files\img\148_Abundance of Sickness.jpg" id="DEC24_148_Abundance of Sickness" data-flag="@X" onclick="openSidebar('DEC24_148_Abundance of Sickness',false)"></div>
 				<div class="container"><img loading="lazy" alt="sets\DEC24-files\img\236_Golden Gun.jpg" id="DEC24_236_Golden Gun" data-flag="@X" onclick="openSidebar('DEC24_236_Golden Gun',false)"></div>
@@ -787,7 +787,7 @@
 				<div class="container"><img loading="lazy" alt="sets\DEC24-files\img\397_The Horde.jpg" id="DEC24_397_The Horde" data-flag="@X" onclick="openSidebar('DEC24_397_The Horde',false)"></div>
 				<div class="container"><img loading="lazy" alt="sets\DEC24-files\img\353_Bufous III, King of Toads.jpg" id="DEC24_353_Bufous III, King of Toads" data-flag="@X" onclick="openSidebar('DEC24_353_Bufous III, King of Toads',false)"></div>
 				<div class="container"><img loading="lazy" alt="sets\DEC24-files\img\338_Antithetical Alliance.jpg" id="DEC24_338_Antithetical Alliance" data-flag="@X" onclick="openSidebar('DEC24_338_Antithetical Alliance',false)"></div>
-				<div class="container"><img loading="lazy" alt="sets\DEC24-files\img\440_The Nucleus.jpg" id="DEC24_440_The Nucleus" data-flag="@X" onclick="openSidebar('DEC24_440_The Nucleus',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DEC24-files\img\440_The Nucleus.jpg" id="DEC24_440_The Nucleus" data-flag="@X" onclick="openSidebar('DEC24_440_The Nucleus',true)"></div>
 				<div class="container"><img loading="lazy" alt="img\e.png" id="DEC24_e" data-flag="@E" onclick="openSidebar('DEC24_e',false)"></div>
 				<div class="container"><img loading="lazy" alt="sets\DEC24-files\img\462_Ray, Union Spark.jpg" id="DEC24_462_Ray, Union Spark" data-flag="@X" onclick="openSidebar('DEC24_462_Ray, Union Spark',false)"></div>
 				<div class="container"><img loading="lazy" alt="sets\DEC24-files\img\357_Calcifying Infestation.jpg" id="DEC24_357_Calcifying Infestation" data-flag="@X" onclick="openSidebar('DEC24_357_Calcifying Infestation',false)"></div>
@@ -844,7 +844,7 @@
 				<div class="container"><img loading="lazy" alt="img\e.png" id="DEC24_e" data-flag="@E" onclick="openSidebar('DEC24_e',false)"></div>
 				<div class="container"><img loading="lazy" alt="img\e.png" id="DEC24_e" data-flag="@E" onclick="openSidebar('DEC24_e',false)"></div>
 				<div class="container"><img loading="lazy" alt="img\e.png" id="DEC24_e" data-flag="@E" onclick="openSidebar('DEC24_e',false)"></div>
-				<div class="container"><img loading="lazy" alt="sets\DEC24-files\img\391_The Gravel Pit.jpg" id="DEC24_391_The Gravel Pit" data-flag="@X" onclick="openSidebar('DEC24_391_The Gravel Pit',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DEC24-files\img\391_The Gravel Pit.jpg" id="DEC24_391_The Gravel Pit" data-flag="@X" onclick="openSidebar('DEC24_391_The Gravel Pit',true)"></div>
 				<div class="container"><img loading="lazy" alt="img\e.png" id="DEC24_e" data-flag="@E" onclick="openSidebar('DEC24_e',false)"></div>
 				<div class="container"><img loading="lazy" alt="img\e.png" id="DEC24_e" data-flag="@E" onclick="openSidebar('DEC24_e',false)"></div>
 				<div class="container"><img loading="lazy" alt="img\e.png" id="DEC24_e" data-flag="@E" onclick="openSidebar('DEC24_e',false)"></div>
@@ -1179,6 +1179,12 @@
 
 				let all_tags = new Set();
 				card_list_arrayified.forEach(card => {
+					if (card.card_name) {
+						card.card_name = card.card_name.replace(/[\r\n]+/g, '').trim();
+					}
+					if (card.card_name2) {
+						card.card_name2 = card.card_name2.replace(/[\r\n]+/g, '').trim();
+					}
 					if (card.notes) {
 						const tagMatches = card.notes.matchAll(/!tag(?:<\w+>)?\s+([^\s\n\b]+)/g);
 						for (const match of tagMatches) {

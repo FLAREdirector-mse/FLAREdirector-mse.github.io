@@ -333,7 +333,7 @@
         "number": 83,
         "shape": "class split",
         "set": "JUN25",
-        "rotated": false,
+        "rotated": true,
         "position": ""
     },
     {
@@ -1217,7 +1217,7 @@
         "number": 689,
         "shape": "fuse split",
         "set": "JUN25",
-        "rotated": false,
+        "rotated": true,
         "position": ""
     },
     {
@@ -2405,7 +2405,7 @@
         "number": 119,
         "shape": "battle split",
         "set": "JUN25",
-        "rotated": false,
+        "rotated": true,
         "position": ""
     },
     {
@@ -2853,7 +2853,7 @@
         "number": 204,
         "shape": "transform double faced split",
         "set": "JUN25",
-        "rotated": false,
+        "rotated": true,
         "position": ""
     },
     {
@@ -4744,7 +4744,7 @@
         "number": 452,
         "shape": "fuse split",
         "set": "JUN25",
-        "rotated": false,
+        "rotated": true,
         "position": ""
     },
     {
@@ -4818,7 +4818,7 @@
         "number": 275,
         "shape": "fuse split",
         "set": "JUN25",
-        "rotated": false,
+        "rotated": true,
         "position": ""
     },
     {
@@ -5215,7 +5215,7 @@
         "number": 708,
         "shape": "fuse split",
         "set": "JUN25",
-        "rotated": false,
+        "rotated": true,
         "position": ""
     },
     {
@@ -5518,7 +5518,7 @@
         "number": 707,
         "shape": "fuse split",
         "set": "JUN25",
-        "rotated": false,
+        "rotated": true,
         "position": ""
     },
     {
@@ -6173,7 +6173,7 @@
         "number": 706,
         "shape": "fuse split",
         "set": "JUN25",
-        "rotated": false,
+        "rotated": true,
         "position": ""
     },
     {
@@ -6400,7 +6400,7 @@
         "number": 705,
         "shape": "fuse split",
         "set": "JUN25",
-        "rotated": false,
+        "rotated": true,
         "position": ""
     },
     {

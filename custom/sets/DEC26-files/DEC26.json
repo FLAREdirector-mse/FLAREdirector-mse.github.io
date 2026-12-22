@@ -4716,7 +4716,7 @@
             "number": 71,
             "color_identity": "W",
             "cost": "{2}{W}{W}",
-            "rules_text": "Enchant creature\nWhenever enchanted creature deals combat damage to a player, you create that many 1/1 white Goat creature tokens.\nUmbra armor [i](If enchanted permanent would be destroyed, instead remove all damage from it and destroy this Aura.)[/i]",
+            "rules_text": "Enchant creature\nWhenever enchanted creature deals combat damage to a player, you create that many 1/1 white Goat creature tokens.\nUmbra armor [i](If enchanted creature would be destroyed, instead remove all damage from it and destroy this Aura.)[/i]",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
@@ -18961,7 +18961,7 @@
             "shape": "normal",
             "set": "DEC26",
             "loyalty": "",
-            "artist": "Unknown & Richard One",
+            "artist": "Richard One",
             "alias": "",
             "position": "900",
             "rotated": false,
@@ -21901,5 +21901,6 @@
             "rotated": false,
             "notes": ""
         }
-    ]
+    ],
+    "version": 2
 }

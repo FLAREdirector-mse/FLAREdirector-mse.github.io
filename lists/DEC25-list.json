@@ -1311,7 +1311,7 @@
         "number": 0,
         "shape": "battle split",
         "set": "DEC25",
-        "rotated": false,
+        "rotated": true,
         "position": ""
     },
     {
@@ -1391,7 +1391,7 @@
         "number": 299,
         "shape": "class split",
         "set": "DEC25",
-        "rotated": false,
+        "rotated": true,
         "position": ""
     },
     {
@@ -3884,7 +3884,7 @@
         "number": 0,
         "shape": "fuse split",
         "set": "DEC25",
-        "rotated": false,
+        "rotated": true,
         "position": ""
     },
     {
@@ -4204,7 +4204,7 @@
         "number": 0,
         "shape": "fuse split",
         "set": "DEC25",
-        "rotated": false,
+        "rotated": true,
         "position": ""
     },
     {
@@ -4492,7 +4492,7 @@
         "number": 0,
         "shape": "battle split",
         "set": "DEC25",
-        "rotated": false,
+        "rotated": true,
         "position": ""
     },
     {
@@ -4636,7 +4636,7 @@
         "number": 0,
         "shape": "battle split",
         "set": "DEC25",
-        "rotated": false,
+        "rotated": true,
         "position": ""
     },
     {
@@ -4900,7 +4900,7 @@
         "number": 0,
         "shape": "modal double faced split",
         "set": "DEC25",
-        "rotated": false,
+        "rotated": true,
         "position": ""
     },
     {
@@ -5068,7 +5068,7 @@
         "number": 0,
         "shape": "battle split",
         "set": "DEC25",
-        "rotated": false,
+        "rotated": true,
         "position": ""
     },
     {
@@ -5220,7 +5220,7 @@
         "number": 1,
         "shape": "transform double faced split",
         "set": "DEC25",
-        "rotated": false,
+        "rotated": true,
         "position": ""
     },
     {
@@ -6623,7 +6623,7 @@
         "number": 0,
         "shape": "fuse split",
         "set": "DEC25",
-        "rotated": false,
+        "rotated": true,
         "position": ""
     },
     {
@@ -7665,7 +7665,7 @@
         "number": 0,
         "shape": "fuse split",
         "set": "DEC25",
-        "rotated": false,
+        "rotated": true,
         "position": ""
     },
     {
