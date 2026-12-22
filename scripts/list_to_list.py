@@ -233,7 +233,7 @@ def convertList(setCode):
 						final_list.append(blank1)
 					else:
 						ca = arr[row]
-						final_list.append({'card_name':ca['card_name'],'number':ca['number'],'shape':ca['shape'],'set':code,'rotated':(False if 'rotated' not in ca else ca['rotated']),'position':('' if 'position' not in ca else ca['position'])})
+						final_list.append({'card_name':ca['card_name'],'number':ca['number'],'shape':ca['shape'],'set':code,'rotated':(False if 'token split' in ca['shape'] else True if 'spli' in ca['shape'] else False if 'rotated' not in ca else ca['rotated']),'position':('' if 'position' not in ca else ca['position'])})
 
 			if len(r['cards']) == 1: # single-card categories
 				if not row_count % 5 == 0:
@@ -248,6 +248,11 @@ def convertList(setCode):
 		json.dump(final_list, f, indent=4)
 
 def cleanCard(card):
+	if 'card_name' in card:
+		card['card_name'] = card['card_name'].replace('\n', '').replace('\r', '').strip()
+	if 'card_name2' in card:
+		card['card_name2'] = card['card_name2'].replace('\n', '').replace('\r', '').strip()
+
 	#CE: fix for devoid cards
 	if 'devoid' in card['rules_text'].lower():
 		card['color'] = card['color_identity']
