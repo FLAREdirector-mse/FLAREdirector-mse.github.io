@@ -2565,9 +2565,7 @@ Whenever Noelle attacks, the next instant or sorcery spell you cast this turn ga
 		</card>
 		<card>
 			<name>Snowgrave</name>
-			<text>Tap target creature and put two stun counters on it. Then if there are four
-or more stun counters among creatures
-you don&apos;t control, destroy all creatures you don&apos;t control with counters on them.</text>
+			<text>Tap target creature and put two stun counters on it. Then if there are four or more stun counters among creatures you don&apos;t control, destroy all creatures you don&apos;t control with counters on them.</text>
 			<set rarity="rare" picurl="https://flaredirector-mse.github.io/sets/DEC26-files/img/141.png" num="104">DEC26</set>
 			<prop>
 				<layout>normal</layout>
@@ -2601,7 +2599,7 @@ When Nihilar dies, you may pay {2}{U}{U}. If you do, restart the game, except yo
 		</card>
 		<card>
 			<name>Snow-Covered Command Tower</name>
-			<text></text>
+			<text>{T}: Add one mana of any color in your commander&apos;s color identity.</text>
 			<set rarity="special" picurl="https://flaredirector-mse.github.io/sets/DEC26-files/img/143.png" num="971">DEC26</set>
 			<prop>
 				<layout>normal</layout>
@@ -4868,13 +4866,11 @@ Waterbend {4}: Earthbend 3. Activate only during your turn.</text>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>Soldier</name>
-			<text>When this token dies, earthbend 1. (Target land you control becomes a 0/0 creature with haste that&apos;s still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)
----
-(Back): Golden Age</text>
-			<set rarity="common" picurl="https://flaredirector-mse.github.io/sets/DEC26-files/img/271_front.png" num="761a">DEC26</set>
+			<name>Soldier DEC26</name>
+			<text>When this token dies, earthbend 1. (Target land you control becomes a 0/0 creature with haste that&apos;s still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)</text>
+			<set rarity="common" picurl="https://flaredirector-mse.github.io/sets/DEC26-files/img/271.png" num="761">DEC26</set>
 			<prop>
-				<layout>transform</layout>
+				<layout>normal</layout>
 				<side>front</side>
 				<type>Token Creature — Soldier</type>
 				<maintype>Creature</maintype>
@@ -4885,30 +4881,7 @@ Waterbend {4}: Earthbend 3. Activate only during your turn.</text>
 				<pt>1/1</pt>
 			</prop>
 			<tablerow>2</tablerow>
-			<related attach="transform">Golden Age</related>
-		</card>
-		<card>
-			<name>Golden Age</name>
-			<text>&quot;Welcome to Republic City, the place
-of hopes, dreams, and Spirit Wilds!
-This metropolis truly has something
-for everyone. Come be a part of
-the action in Republic City!&quot;
-—Shiro Shinobi
----
-(Front): Soldier</text>
-			<set rarity="common" picurl="https://flaredirector-mse.github.io/sets/DEC26-files/img/271_back.png" num="761b">DEC26</set>
-			<prop>
-				<layout>transform</layout>
-				<side>back</side>
-				<type>Reminder</type>
-				<maintype>Reminder</maintype>
-				<manacost></manacost>
-				<cmc>0</cmc>
-				<coloridentity>BG</coloridentity>
-			</prop>
-			<tablerow>1</tablerow>
-			<related attach="transform">Soldier</related>
+			<token>1</token>
 		</card>
 		<card>
 			<name>Cultist of the Eternal End</name>

@@ -1,4 +1,18 @@
 ﻿[
+    "h->custom.html",
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    "a->main",
     {
         "card_name": "Archon of Frostbite",
         "number": 29,
@@ -6734,12 +6748,12 @@
         "card_name": "e"
     },
     {
-        "card_name": "Soldier",
-        "number": 761,
-        "shape": "transform double faced",
+        "card_name": "Dragged from the Dregs",
+        "number": 832,
+        "shape": "normal",
         "set": "DEC26",
         "rotated": false,
-        "position": "271"
+        "position": "927"
     },
     {
         "card_name": "Enrage",
@@ -6759,12 +6773,7 @@
         "card_name": "e"
     },
     {
-        "card_name": "Dragged from the Dregs",
-        "number": 832,
-        "shape": "normal",
-        "set": "DEC26",
-        "rotated": false,
-        "position": "927"
+        "card_name": "e"
     },
     {
         "card_name": "Alarming Trapjaw",
@@ -9200,6 +9209,26 @@
         "set": "DEC26",
         "rotated": false,
         "position": "255"
+    },
+    {
+        "card_name": "Soldier",
+        "number": 761,
+        "shape": "token",
+        "set": "DEC26",
+        "rotated": false,
+        "position": "271"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
     },
     {
         "card_name": "er"
