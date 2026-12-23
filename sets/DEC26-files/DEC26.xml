@@ -10623,7 +10623,7 @@ Whenever Spamton[, Big Shot] deals combat damage [to a player], discard two card
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Legendary Creature</type>
+				<type>Legendary Creature — Construct</type>
 				<maintype>Creature</maintype>
 				<manacost>1R</manacost>
 				<cmc>2</cmc>

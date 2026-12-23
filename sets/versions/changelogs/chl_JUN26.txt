@@ -1,4 +1,9 @@
-﻿VERSION 35 CHANGELOG
+﻿VERSION 36 CHANGELOG
+====================
+
+No changes.
+
+VERSION 35 CHANGELOG
 ====================
 
 No changes.

@@ -8724,6 +8724,14 @@
         "position": "133"
     },
     {
+        "card_name": "Island",
+        "number": 999,
+        "shape": "normal",
+        "set": "DEC26",
+        "rotated": false,
+        "position": "134"
+    },
+    {
         "card_name": "Plains",
         "number": 994,
         "shape": "normal",
@@ -8898,9 +8906,6 @@
         "set": "DEC26",
         "rotated": false,
         "position": "1012"
-    },
-    {
-        "card_name": "e"
     },
     {
         "card_name": "er"
