@@ -1,0 +1,1 @@
+Star power (🌠) is a new kind of counter. When a creature with one or more star counters on it dies, those counters are put on another target creature you control. They have no inherent rules text.

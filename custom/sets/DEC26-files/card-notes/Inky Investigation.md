@@ -1,0 +1,1 @@
+The card text forms a haiku. Lifeloss is predicated on the number of Clues you own.
