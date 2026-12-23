@@ -5,7 +5,7 @@
 			<name>DEC26</name>
 			<longname>Secret Santa Dec. 2026</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-12-22</releasedate>
+			<releasedate>2026-12-23</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -1806,7 +1806,7 @@ counter on that creature.</text>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>Zagreus, Underworld Prince</name>
+			<name>Zagreus Underworld Prince</name>
 			<text>When Zagreus enters, create a Blood token. (It&apos;s an artifact with &quot;{1}, {T}, Discard a card, Sacrifice this token: Draw a card.&quot;)
 Whenever you discard one or more cards, put that many +1/+1 counters on Zagreus.
 Partner—Chthonic (You can have two commanders if both have this ability.)</text>
@@ -2492,8 +2492,7 @@ Vanishing 2 (This token enters with two time counters on it. At the beginning of
 		<card>
 			<name>Spayr, Merchant of Esoterics</name>
 			<text>Lifelink
-{T}, Pay 2 life: Draft a common from Spayr&apos;s
-spellbook.
+{T}, Pay 2 life: Draft a common from Spayr&apos;s spellbook.
 {T}, Pay 4 life: Draft an uncommon from Spayr&apos;s spellbook.
 {T}, Pay 10 life: Draft a rare or mythic from Spayr&apos;s spellbook.</text>
 			<set rarity="mythic" picurl="https://flaredirector-mse.github.io/sets/DEC26-files/img/137.png" num="318">DEC26</set>
@@ -6173,8 +6172,7 @@ Blasphemous Act deals 13 damage to each creature.</text>
 		<card>
 			<name>Bloodsoaked Champion</name>
 			<text>This creature can&apos;t block.
-Raid — {1}{B}: Return this card from your graveyard to the battlefield. Activate only
-if you attacked this turn.</text>
+Raid — {1}{B}: Return this card from your graveyard to the battlefield. Activate only if you attacked this turn.</text>
 			<set rarity="rare" picurl="https://flaredirector-mse.github.io/sets/DEC26-files/img/344.png" num="223">DEC26</set>
 			<prop>
 				<layout>normal</layout>
@@ -6566,7 +6564,8 @@ to your hand. Activate only during your turn and only if an opponent lost life t
 		<card>
 			<name>Hedge Shredder</name>
 			<text>Whenever this Vehicle attacks, you may mill two cards.
-Whenever one or more land cards are put into your graveyard from your library, put them onto the battlefield tapped.
+Whenever one or more land cards are put into
+your graveyard from your library, put them onto the battlefield tapped.
 Crew 1 (Tap any number of creatures you control with total power 1 or more: This Vehicle becomes an artifact creature until end of turn.)</text>
 			<set rarity="rare" picurl="https://flaredirector-mse.github.io/sets/DEC26-files/img/367.png" num="479">DEC26</set>
 			<prop>
@@ -8449,8 +8448,7 @@ Each creature card in your hand has sneak {1}{R}{G}.</text>
 		</card>
 		<card>
 			<name>Nomad of the Meadow</name>
-			<text>Eminence — Whenever you give a
-gift, if Nomad of the Meadow is in the command zone or on the battlefield, you create a 1/1 white Caribou snow creature token and each player creates a snow Treasure token.</text>
+			<text>Eminence — Whenever you give a gift, if Nomad of the Meadow is in the command zone or on the battlefield, you create a 1/1 white Caribou snow creature token and each player creates a snow Treasure token.</text>
 			<set rarity="mythic" picurl="https://flaredirector-mse.github.io/sets/DEC26-files/img/474.png" num="708">DEC26</set>
 			<prop>
 				<layout>normal</layout>
@@ -8522,7 +8520,7 @@ Reactive (Cast either half, then exile it. You may cast the other half from exil
 
 ---
 
-Each player draws two cards
+Each player draws two cards.
 Reactive (Cast either half, then exile it. You may cast the other half from exile.)</text>
 			<set rarity="common" picurl="https://flaredirector-mse.github.io/sets/DEC26-files/img/478.png" num="858">DEC26</set>
 			<prop>
@@ -12551,7 +12549,7 @@ Evoke {B} (You may cast this spell for its evoke cost. If you do, it&apos;s sacr
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Witch Shadow</type>
+				<type>Creature — Shade Warlock</type>
 				<maintype>Creature</maintype>
 				<manacost>2B</manacost>
 				<cmc>3</cmc>
@@ -12938,7 +12936,7 @@ At the beginning of your end step, return The Flash to its owner&apos;s hand unl
 		</card>
 		<card>
 			<name>Sunder the Forged World</name>
-			<text>Target legendary creature you control gains indestructible until end of turn.
+			<text>Up to one target legendary creature you control gains indestructible until end of turn.
 Destroy all creatures.</text>
 			<set rarity="rare" picurl="https://flaredirector-mse.github.io/sets/DEC26-files/img/727.png" num="110">DEC26</set>
 			<prop>

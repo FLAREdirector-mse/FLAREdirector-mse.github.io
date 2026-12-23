@@ -2069,7 +2069,7 @@
             "notes": ""
         },
         {
-            "card_name": "Zagreus, Underworld Prince",
+            "card_name": "Zagreus Underworld Prince",
             "color": "BR",
             "rarity": "mythic",
             "type": "Legendary Creature \u2014 God Warrior",
@@ -2087,7 +2087,7 @@
             "alias": "",
             "position": "99",
             "rotated": false,
-            "notes": ""
+            "notes": "!exportname Zagreus Underworld Prince"
         },
         {
             "card_name": "Avatar Infernas",
@@ -7218,7 +7218,7 @@
             "number": 223,
             "color_identity": "B",
             "cost": "{B}",
-            "rules_text": "This creature can't block.\n[i]Raid[/i] \u2014 {1}{B}: Return this card from your graveyard to the battlefield. Activate only\nif you attacked this turn.",
+            "rules_text": "This creature can't block.\n[i]Raid[/i] \u2014 {1}{B}: Return this card from your graveyard to the battlefield. Activate only if you attacked this turn.",
             "flavor_text": "[i]Participated in a thousand raids, survived a hundred injuries.[/i]",
             "pt": "2/1",
             "special_text": "",
@@ -7701,7 +7701,7 @@
             "number": 479,
             "color_identity": "G",
             "cost": "{2}{G}{G}",
-            "rules_text": "Whenever this Vehicle attacks, you may mill two cards.\nWhenever one or more land cards are put into your graveyard from your library, put them onto the battlefield tapped.\nCrew 1 [i](Tap any number of creatures you control with total power 1 or more: This Vehicle becomes an artifact creature until end of turn.)[/i]",
+            "rules_text": "Whenever this Vehicle attacks, you may mill two cards.\nWhenever one or more land cards are put into\nyour graveyard from your library, put them onto the battlefield tapped.\nCrew 1 [i](Tap any number of creatures you control with total power 1 or more: This Vehicle becomes an artifact creature until end of turn.)[/i]",
             "flavor_text": "[i][/i]",
             "pt": "5/5",
             "special_text": "",
@@ -10004,7 +10004,7 @@
             "color2": "W",
             "type2": "Sorcery",
             "cost2": "{1}{W}{W}",
-            "rules_text2": "Each player draws two cards",
+            "rules_text2": "Each player draws two cards.",
             "flavor_text2": "[i][/i]",
             "pt2": "",
             "special_text2": "",
@@ -14807,7 +14807,7 @@
             "card_name": "Rimecaller",
             "color": "B",
             "rarity": "rare",
-            "type": "Creature \u2014 Witch Shadow",
+            "type": "Creature \u2014 Shade Warlock",
             "number": 303,
             "color_identity": "B",
             "cost": "{2}{B}",
@@ -15243,7 +15243,7 @@
             "number": 110,
             "color_identity": "W",
             "cost": "{3}{W}{W}",
-            "rules_text": "Target legendary creature you control gains indestructible until end of turn.\nDestroy all creatures.",
+            "rules_text": "Up to one target legendary creature you control gains indestructible until end of turn.\nDestroy all creatures.",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
@@ -21911,5 +21911,5 @@
             "notes": ""
         }
     ],
-    "version": 4
+    "version": 5
 }

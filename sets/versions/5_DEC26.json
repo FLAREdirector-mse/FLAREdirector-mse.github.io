@@ -2069,7 +2069,7 @@
             "notes": ""
         },
         {
-            "card_name": "Zagreus, Underworld Prince",
+            "card_name": "Zagreus Underworld Prince",
             "color": "BR",
             "rarity": "mythic",
             "type": "Legendary Creature \u2014 God Warrior",
@@ -2087,7 +2087,7 @@
             "alias": "",
             "position": "99",
             "rotated": false,
-            "notes": ""
+            "notes": "!exportname Zagreus Underworld Prince"
         },
         {
             "card_name": "Avatar Infernas",
@@ -2804,7 +2804,7 @@
             "alias": "",
             "position": "134",
             "rotated": false,
-            "notes": ""
+            "notes": "!group Island"
         },
         {
             "card_name": "Plains",
@@ -6250,7 +6250,7 @@
             "color_identity": "R",
             "cost": "{R}",
             "rules_text": "When this creature enters, you may tap it. If you do, it deals 1 damage to any target.",
-            "flavor_text": "[i]\u201cWe have a new protector!\u201d\n\u201cAfter Phyrexian invaders and Mycotyrant swarms, we have been blessed with a new sun to give us strength!\u201d\n\u201cWhat could possibly go wrong?\u201d[/i]",
+            "flavor_text": "[i]\u201cWe have a new protector!\u201d\n\u201cAfter Phyrexian invaders and Mycotyrant swarms, we have been blessed with a new sun to give us strength!\u201dLEGENDNAME>\n\u201cWhat could possibly go wrong?\u201d[/i]",
             "pt": "1/1",
             "special_text": "",
             "shape": "normal",
@@ -7008,7 +7008,7 @@
             "number": 104,
             "color_identity": "W",
             "cost": "{3}{W}",
-            "rules_text": "Vigilance, lifelink\nWhenever a planeswalker you control dies, if it was dealt combat damage this turn, return it to the battlefield under your control with a finality counter on it.\nDisguise {W}{W} [i](You may cast this card face down for {3} as a 2/2 creature with ward {2}. Turn it face up any time for its disguise cost.)[/i]",
+            "rules_text": "Vigilance, lifelink\nWhenever a planeswalker you control dies, if\nit was dealt combat damage this turn, return\nit to the battlefield under your control with a finality counter on it.\nDisguise {W}{W} [i](You may cast this card face down[/i]\n[i]for {3} as a 2/2 creature with ward {2}. Turn it face up any time for its disguise cost.)[/i]",
             "flavor_text": "[i][/i]",
             "pt": "4/1",
             "special_text": "",
@@ -7218,7 +7218,7 @@
             "number": 223,
             "color_identity": "B",
             "cost": "{B}",
-            "rules_text": "This creature can't block.\n[i]Raid[/i] \u2014 {1}{B}: Return this card from your graveyard to the battlefield. Activate only\nif you attacked this turn.",
+            "rules_text": "This creature can't block.\n[i]Raid[/i] \u2014 {1}{B}: Return this card from your graveyard to the battlefield. Activate only if you attacked this turn.",
             "flavor_text": "[i]Participated in a thousand raids, survived a hundred injuries.[/i]",
             "pt": "2/1",
             "special_text": "",
@@ -7701,7 +7701,7 @@
             "number": 479,
             "color_identity": "G",
             "cost": "{2}{G}{G}",
-            "rules_text": "Whenever this Vehicle attacks, you may mill two cards.\nWhenever one or more land cards are put into your graveyard from your library, put them onto the battlefield tapped.\nCrew 1 [i](Tap any number of creatures you control with total power 1 or more: This Vehicle becomes an artifact creature until end of turn.)[/i]",
+            "rules_text": "Whenever this Vehicle attacks, you may mill two cards.\nWhenever one or more land cards are put into\nyour graveyard from your library, put them onto the battlefield tapped.\nCrew 1 [i](Tap any number of creatures you control with total power 1 or more: This Vehicle becomes an artifact creature until end of turn.)[/i]",
             "flavor_text": "[i][/i]",
             "pt": "5/5",
             "special_text": "",
@@ -9969,7 +9969,7 @@
             "number": 926,
             "color_identity": "WUG",
             "cost": "",
-            "rules_text": "This land enters tapped.\n{T}: Add {G}, {W}, or {U}.\n[i]Paradox[/i] \u2014 Sacrifice this land: Draw a card. Activate only if you've cast a spell from anywhere other than your hand this turn.",
+            "rules_text": "This land enters tapped.\n{T}: Add {G}, {W}, or {U}.\nParadox \u2014 Sacrifice this land: Draw a card. Activate only if you've cast a spell from anywhere other than your hand this turn. [i](You may cast this spell with different mana cost, color, and size. It keeps its abilities and types and gains abilities in square brackets.)[/i]",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
@@ -14807,7 +14807,7 @@
             "card_name": "Rimecaller",
             "color": "B",
             "rarity": "rare",
-            "type": "Creature \u2014 Witch Shadow",
+            "type": "Creature \u2014 Shade Warlock",
             "number": 303,
             "color_identity": "B",
             "cost": "{2}{B}",
@@ -15243,7 +15243,7 @@
             "number": 110,
             "color_identity": "W",
             "cost": "{3}{W}{W}",
-            "rules_text": "Target legendary creature you control gains indestructible until end of turn.\nDestroy all creatures.",
+            "rules_text": "Up to one target legendary creature you control gains indestructible until end of turn.\nDestroy all creatures.",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",

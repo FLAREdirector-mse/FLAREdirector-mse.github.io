@@ -1,0 +1,1 @@
+Related cards: [Thauss, Zealot of Sothera](https://flaredirector-mse.github.io/card?set=DEC26&num=1&name=Thauss%2C+Zealot+of+Sothera), [Touch of the Dark Star](https://flaredirector-mse.github.io/card?set=DEC26&num=18&name=Touch+of+the+Dark+Star), [The Abyss Stares Back](https://flaredirector-mse.github.io/card?set=DEC26&num=2&name=The+Abyss+Stares+Back).

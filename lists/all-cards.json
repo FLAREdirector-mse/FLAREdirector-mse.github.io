@@ -35972,7 +35972,7 @@
             "v_mana": "Prismatic/v_mana.png"
         },
         {
-            "card_name": "Zagreus, Underworld Prince",
+            "card_name": "Zagreus Underworld Prince",
             "color": "BR",
             "rarity": "mythic",
             "type": "Legendary Creature \u2013 God Warrior",
@@ -35990,10 +35990,9 @@
             "alias": "",
             "position": "99",
             "rotated": false,
-            "notes": "",
+            "notes": "!exportname Zagreus Underworld Prince",
             "image_type": "png",
-            "v_mana": "Prismatic/v_mana.png",
-            "designer_notes": "<p><img alt=\"\" src=\"https://flaredirector-mse.github.io/sets/DEC26-files/img/774.png\" /></p>"
+            "v_mana": "Prismatic/v_mana.png"
         },
         {
             "card_name": "Avatar Infernas",
@@ -36774,7 +36773,7 @@
             "alias": "",
             "position": "134",
             "rotated": false,
-            "notes": "",
+            "notes": "!group Island",
             "image_type": "png",
             "v_mana": "Prismatic/v_mana.png"
         },
@@ -36832,7 +36831,7 @@
             "number": 318,
             "color_identity": "B",
             "cost": "{1}{B}{B}",
-            "rules_text": "Lifelink\n{T}, Pay 2 life: Draft a common from Spayr's spellbook.\n{T}, Pay 4 life: Draft an uncommon from Spayr's spellbook.\n{T}, Pay 10 life: Draft a rare or mythic from Spayr's spellbook.",
+            "rules_text": "Lifelink\n{T}, Pay 2 life: Draft a common from Spayr's\nspellbook.\n{T}, Pay 4 life: Draft an uncommon from Spayr's spellbook.\n{T}, Pay 10 life: Draft a rare or mythic from Spayr's spellbook.",
             "flavor_text": "[i][/i]",
             "pt": "3/3",
             "special_text": "",
@@ -36846,7 +36845,7 @@
             "notes": "",
             "image_type": "png",
             "v_mana": "Prismatic/v_mana.png",
-            "designer_notes": "<p>test 1\nCommon \u2014 <a href=\"https://scryfall.com/card/mrd/158/copper-myr\">Copper Myr</a>, <a href=\"https://scryfall.com/card/mrd/180/gold-myr\">Gold Myr</a>, <a href=\"https://scryfall.com/card/mbs/110/ichor-wellspring\">Ichor Wellspring</a>, <a href=\"https://scryfall.com/card/mrd/187/iron-myr\">Iron Myr</a>, <a href=\"https://scryfall.com/card/mrd/191/leaden-myr\">Leaden Myr</a>, <a href=\"https://scryfall.com/card/cmr/322/maelstrom-colossus\">Maelstrom Colossus</a>, <a href=\"https://scryfall.com/card/m12/212/manalith\">Manalith</a>, <a href=\"https://scryfall.com/card/mrd/241/silver-myr\">Silver Myr</a>, <a href=\"https://scryfall.com/card/mh1/235/universal-automaton\">Universal Automaton</a>, <a href=\"https://scryfall.com/card/5dn/165/wayfarers-bauble\">Wayfarer\u2019s Bauble</a>\n<br>\nUncommon \u2014 <a href=\"https://scryfall.com/card/dom/220/jhoiras-familiar\">Jhoira\u2019s Familiar</a>, <a href=\"https://scryfall.com/card/mrd/201/loxodon-warhammer\">Loxodon Warhammer</a>, <a href=\"https://scryfall.com/card/m20/230/manifold-key\">Manifold Key</a>, <a href=\"https://scryfall.com/card/som/174/memnite\">Memnite</a>, <a href=\"https://scryfall.com/card/5dn/143/pentad-prism\">Pentad Prism</a>, <a href=\"https://scryfall.com/card/chk/268/senseis-divining-top\">Sensei\u2019s Divining Top</a>, <a href=\"https://scryfall.com/card/dst/140/skullclamp\">Skullclamp</a>, <a href=\"https://scryfall.com/card/uds/139/thran-dynamo\">Thran Dynamo</a>, <a href=\"https://scryfall.com/card/ice/343/urzas-bauble\">Urza\u2019s Bauble</a>, <a href=\"https://scryfall.com/card/dst/160/whispersilk-cloak\">Whispersilk Cloak</a>\n<br>\nRare \u2014 <a href=\"https://scryfall.com/card/mh2/219/academy-manufactor\">Academy Manufactor</a>, <a href=\"https://scryfall.com/card/dom/217/helm-of-the-host\">Helm of the Host</a>, <a href=\"https://scryfall.com/card/mrd/245/solemn-simulacrum\">Solemn Simulacrum</a>, <a href=\"https://scryfall.com/card/ori/240/sword-of-the-animist\">Sword of the Animist</a>, <a href=\"https://scryfall.com/card/aer/181/walking-ballista\">Walking Ballista</a>\n<br>\nMythic \u2014 <a href=\"https://scryfall.com/card/lci/249/chimil-the-inner-sun\">Chimil, the Inner Sun</a>, <a href=\"https://scryfall.com/card/bro/240/portal-to-phyrexia\">Portal to Phyrexia</a>, <a href=\"https://scryfall.com/card/ltr/246/the-one-ring\">The One Ring</a></p>"
+            "designer_notes": "<p>Common \u2014 <a href=\"https://scryfall.com/card/mrd/158/copper-myr\">Copper Myr</a>, <a href=\"https://scryfall.com/card/mrd/180/gold-myr\">Gold Myr</a>, <a href=\"https://scryfall.com/card/mbs/110/ichor-wellspring\">Ichor Wellspring</a>, <a href=\"https://scryfall.com/card/mrd/187/iron-myr\">Iron Myr</a>, <a href=\"https://scryfall.com/card/mrd/191/leaden-myr\">Leaden Myr</a>, <a href=\"https://scryfall.com/card/cmr/322/maelstrom-colossus\">Maelstrom Colossus</a>, <a href=\"https://scryfall.com/card/m12/212/manalith\">Manalith</a>, <a href=\"https://scryfall.com/card/mrd/241/silver-myr\">Silver Myr</a>, <a href=\"https://scryfall.com/card/mh1/235/universal-automaton\">Universal Automaton</a>, <a href=\"https://scryfall.com/card/5dn/165/wayfarers-bauble\">Wayfarer\u2019s Bauble</a>\n<br>\nUncommon \u2014 <a href=\"https://scryfall.com/card/dom/220/jhoiras-familiar\">Jhoira\u2019s Familiar</a>, <a href=\"https://scryfall.com/card/mrd/201/loxodon-warhammer\">Loxodon Warhammer</a>, <a href=\"https://scryfall.com/card/m20/230/manifold-key\">Manifold Key</a>, <a href=\"https://scryfall.com/card/som/174/memnite\">Memnite</a>, <a href=\"https://scryfall.com/card/5dn/143/pentad-prism\">Pentad Prism</a>, <a href=\"https://scryfall.com/card/chk/268/senseis-divining-top\">Sensei\u2019s Divining Top</a>, <a href=\"https://scryfall.com/card/dst/140/skullclamp\">Skullclamp</a>, <a href=\"https://scryfall.com/card/uds/139/thran-dynamo\">Thran Dynamo</a>, <a href=\"https://scryfall.com/card/ice/343/urzas-bauble\">Urza\u2019s Bauble</a>, <a href=\"https://scryfall.com/card/dst/160/whispersilk-cloak\">Whispersilk Cloak</a>\n<br>\nRare \u2014 <a href=\"https://scryfall.com/card/mh2/219/academy-manufactor\">Academy Manufactor</a>, <a href=\"https://scryfall.com/card/dom/217/helm-of-the-host\">Helm of the Host</a>, <a href=\"https://scryfall.com/card/mrd/245/solemn-simulacrum\">Solemn Simulacrum</a>, <a href=\"https://scryfall.com/card/ori/240/sword-of-the-animist\">Sword of the Animist</a>, <a href=\"https://scryfall.com/card/aer/181/walking-ballista\">Walking Ballista</a>\n<br>\nMythic \u2014 <a href=\"https://scryfall.com/card/lci/249/chimil-the-inner-sun\">Chimil, the Inner Sun</a>, <a href=\"https://scryfall.com/card/bro/240/portal-to-phyrexia\">Portal to Phyrexia</a>, <a href=\"https://scryfall.com/card/ltr/246/the-one-ring\">The One Ring</a></p>"
         },
         {
             "card_name": "Cosmos Colonist",
@@ -41378,7 +41377,7 @@
             "number": 104,
             "color_identity": "W",
             "cost": "{3}{W}",
-            "rules_text": "Vigilance, lifelink\nWhenever a planeswalker you control dies, if it was dealt combat damage this turn, return it to the battlefield under your control with a finality counter on it.\nDisguise {W}{W} [i](You may cast this card face down for {3} as a 2/2 creature with ward {2}. Turn it face up any time for its disguise cost.)[/i]",
+            "rules_text": "Vigilance, lifelink\nWhenever a planeswalker you control dies, if\nit was dealt combat damage this turn, return\nit to the battlefield under your control with a finality counter on it.\nDisguise {W}{W} [i](You may cast this card face down[/i]\n[i]for {3} as a 2/2 creature with ward {2}. Turn it face up any time for its disguise cost.)[/i]",
             "flavor_text": "[i][/i]",
             "pt": "4/1",
             "special_text": "",
@@ -41608,7 +41607,7 @@
             "number": 223,
             "color_identity": "B",
             "cost": "{B}",
-            "rules_text": "This creature can't block.\n[i]Raid[/i] \u2013 {1}{B}: Return this card from your graveyard to the battlefield. Activate only\nif you attacked this turn.",
+            "rules_text": "This creature can't block.\n[i]Raid[/i] \u2013 {1}{B}: Return this card from your graveyard to the battlefield. Activate only if you attacked this turn.",
             "flavor_text": "[i]Participated in a thousand raids, survived a hundred injuries.[/i]",
             "pt": "2/1",
             "special_text": "",
@@ -42137,7 +42136,7 @@
             "number": 479,
             "color_identity": "G",
             "cost": "{2}{G}{G}",
-            "rules_text": "Whenever this Vehicle attacks, you may mill two cards.\nWhenever one or more land cards are put into your graveyard from your library, put them onto the battlefield tapped.\nCrew 1 [i](Tap any number of creatures you control with total power 1 or more: This Vehicle becomes an artifact creature until end of turn.)[/i]",
+            "rules_text": "Whenever this Vehicle attacks, you may mill two cards.\nWhenever one or more land cards are put into\nyour graveyard from your library, put them onto the battlefield tapped.\nCrew 1 [i](Tap any number of creatures you control with total power 1 or more: This Vehicle becomes an artifact creature until end of turn.)[/i]",
             "flavor_text": "[i][/i]",
             "pt": "5/5",
             "special_text": "",
@@ -44627,7 +44626,7 @@
             "number": 926,
             "color_identity": "WUG",
             "cost": "",
-            "rules_text": "This land enters tapped.\n{T}: Add {G}, {W}, or {U}.\n[i]Paradox[/i] \u2013 Sacrifice this land: Draw a card. Activate only if you've cast a spell from anywhere other than your hand this turn.",
+            "rules_text": "This land enters tapped.\n{T}: Add {G}, {W}, or {U}.\nParadox \u2013 Sacrifice this land: Draw a card. Activate only if you've cast a spell from anywhere other than your hand this turn. [i](You may cast this spell with different mana cost, color, and size. It keeps its abilities and types and gains abilities in square brackets.)[/i]",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
@@ -49917,7 +49916,7 @@
             "card_name": "Rimecaller",
             "color": "B",
             "rarity": "rare",
-            "type": "Creature \u2013 Witch Shadow",
+            "type": "Creature \u2013 Shade Warlock",
             "number": 303,
             "color_identity": "B",
             "cost": "{2}{B}",
@@ -50393,7 +50392,7 @@
             "number": 110,
             "color_identity": "W",
             "cost": "{3}{W}{W}",
-            "rules_text": "Target legendary creature you control gains indestructible until end of turn.\nDestroy all creatures.",
+            "rules_text": "Up to one target legendary creature you control gains indestructible until end of turn.\nDestroy all creatures.",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
@@ -56303,7 +56302,8 @@
             "rotated": false,
             "notes": "",
             "image_type": "png",
-            "v_mana": "Prismatic/v_mana.png"
+            "v_mana": "Prismatic/v_mana.png",
+            "designer_notes": "<p>Related cards: <a href=\"https://flaredirector-mse.github.io/card?set=DEC26&amp;num=0&amp;name=Ritual+of+the+Cosmic+Oubliette\">Ritual of the Cosmic Oubliette</a>, <a href=\"https://flaredirector-mse.github.io/card?set=DEC26&amp;num=18&amp;name=Touch+of+the+Dark+Star\">Touch of the Dark Star</a>, <a href=\"https://flaredirector-mse.github.io/card?set=DEC26&amp;num=2&amp;name=The+Abyss+Stares+Back\">The Abyss Stares Back</a>.</p>"
         },
         {
             "card_name": "The Abyss Stares Back",
@@ -56338,7 +56338,8 @@
             "rotated": false,
             "notes": "\n",
             "image_type": "png",
-            "v_mana": "Prismatic/v_mana.png"
+            "v_mana": "Prismatic/v_mana.png",
+            "designer_notes": "<p>Related cards: <a href=\"https://flaredirector-mse.github.io/card?set=DEC26&amp;num=1&amp;name=Thauss%2C+Zealot+of+Sothera\">Thauss, Zealot of Sothera</a>, <a href=\"https://flaredirector-mse.github.io/card?set=DEC26&amp;num=0&amp;name=Ritual+of+the+Cosmic+Oubliette\">Ritual of the Cosmic Oubliette</a>, <a href=\"https://flaredirector-mse.github.io/card?set=DEC26&amp;num=18&amp;name=Touch+of+the+Dark+Star\">Touch of the Dark Star</a>.</p>"
         },
         {
             "card_name": "Touch of the Dark Star",
@@ -56373,7 +56374,8 @@
             "rotated": false,
             "notes": "\n",
             "image_type": "png",
-            "v_mana": "Prismatic/v_mana.png"
+            "v_mana": "Prismatic/v_mana.png",
+            "designer_notes": "<p>Related cards: <a href=\"https://flaredirector-mse.github.io/card?set=DEC26&amp;num=1&amp;name=Thauss%2C+Zealot+of+Sothera\">Thauss, Zealot of Sothera</a>, <a href=\"https://flaredirector-mse.github.io/card?set=DEC26&amp;num=0&amp;name=Ritual+of+the+Cosmic+Oubliette\">Ritual of the Cosmic Oubliette</a>, <a href=\"https://flaredirector-mse.github.io/card?set=DEC26&amp;num=2&amp;name=The+Abyss+Stares+Back\">The Abyss Stares Back</a>.</p>"
         },
         {
             "card_name": "Ritual of the Cosmic Oubliette",
@@ -56396,7 +56398,8 @@
             "rotated": false,
             "notes": "",
             "image_type": "png",
-            "v_mana": "Prismatic/v_mana.png"
+            "v_mana": "Prismatic/v_mana.png",
+            "designer_notes": "<p>Related cards: <a href=\"https://flaredirector-mse.github.io/card?set=DEC26&amp;num=1&amp;name=Thauss%2C+Zealot+of+Sothera\">Thauss, Zealot of Sothera</a>, <a href=\"https://flaredirector-mse.github.io/card?set=DEC26&amp;num=18&amp;name=Touch+of+the+Dark+Star\">Touch of the Dark Star</a>, <a href=\"https://flaredirector-mse.github.io/card?set=DEC26&amp;num=2&amp;name=The+Abyss+Stares+Back\">The Abyss Stares Back</a>.</p>"
         },
         {
             "card_name": "Creak-of-Old-Wood",
