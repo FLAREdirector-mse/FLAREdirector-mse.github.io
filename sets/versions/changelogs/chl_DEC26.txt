@@ -1,4 +1,22 @@
-﻿VERSION 3 CHANGELOG
+﻿VERSION 4 CHANGELOG
+====================
+
+Golden Age added.
+
+front face removed.
+back face removed.
+
+Equiliuqe, the Communal Town
+rules_text: This land enters tapped.
+{T}: Add {G}, {W}, or {U}.
+Paradox — Sacrifice this land: Draw a card. Activate only if you've cast a spell from anywhere other than your hand this turn. [i](You may cast this spell with different mana cost, color, and size. It keeps its abilities and types and gains abilities in square brackets.)[/i] => This land enters tapped.
+{T}: Add {G}, {W}, or {U}.
+[i]Paradox[/i] — Sacrifice this land: Draw a card. Activate only if you've cast a spell from anywhere other than your hand this turn.
+
+Soldier
+
+
+VERSION 3 CHANGELOG
 ====================
 
 front face added.
