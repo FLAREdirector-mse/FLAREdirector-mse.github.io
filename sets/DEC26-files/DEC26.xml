@@ -14313,8 +14313,7 @@ Whenever you remove a time counter from this card, put a stun counter on up to o
 			<text>Flash
 Vigilance
 When this creature enters and whenever you cast your first spell during each opponent&apos;s turn, you may pay 2 life. If you do, draw a card.
-Whenever an opponent draws their second card
-each turn, they lose 2 life.</text>
+Whenever an opponent draws their second card each turn, they lose 2 life.</text>
 			<set rarity="uncommon" picurl="https://flaredirector-mse.github.io/sets/DEC26-files/img/803.png" num="554">DEC26</set>
 			<prop>
 				<layout>normal</layout>
@@ -14459,8 +14458,7 @@ Flashback {S}{U}{B} (You may cast this card from your graveyard for its flashbac
 			<name>Figra, Unwilling Witness</name>
 			<text>Vanishing 2 (This creature enters with two time counters on it. At the beginning of your upkeep, remove a time counter from it. When the last is removed, sacrifice it.)
 Prowess, prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn twice.)
-Whenever you put one or more time counters on
-a card, spell, or permanent, put a time counter on Figra.</text>
+Whenever you put one or more time counters on a card, spell, or permanent, put a time counter on Figra.</text>
 			<set rarity="uncommon" picurl="https://flaredirector-mse.github.io/sets/DEC26-files/img/811.png" num="622">DEC26</set>
 			<prop>
 				<layout>normal</layout>
@@ -14532,8 +14530,7 @@ At the beginning of your upkeep, remove a counter from this creature. If you do,
 		</card>
 		<card>
 			<name>Seamless Extraction</name>
-			<text>Return target permanent you control with mana value X or less to your hand. When
-you do, you may put a differently named permanent card with mana value X or less from your hand onto the battlefield tapped. If the returned permanent had counters on it and you put a permanent onto the battlefield this way, put those counters onto that permanent.</text>
+			<text>Return target permanent you control with mana value X or less to your hand. When you do, you may put a differently named permanent card with mana value X or less from your hand onto the battlefield tapped. If the returned permanent had counters on it and you put a permanent onto the battlefield this way, put those counters onto that permanent.</text>
 			<set rarity="uncommon" picurl="https://flaredirector-mse.github.io/sets/DEC26-files/img/815.png" num="751">DEC26</set>
 			<prop>
 				<layout>normal</layout>
@@ -14566,8 +14563,7 @@ Flashback {2}{B}{G} (You may cast this card from your graveyard for its flashbac
 		</card>
 		<card>
 			<name>Running Dune</name>
-			<text>At the beginning of combat, this creature
-gains trample and haste until end of turn if its power is greater than its base power.
+			<text>At the beginning of combat, this creature gains trample and haste until end of turn if its power is greater than its base power.
 Whenever a land enters or leaves the battlefield, this creature gets +1/+0 until end of turn.</text>
 			<set rarity="uncommon" picurl="https://flaredirector-mse.github.io/sets/DEC26-files/img/817.png" num="746">DEC26</set>
 			<prop>

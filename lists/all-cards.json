@@ -36845,7 +36845,7 @@
             "notes": "",
             "image_type": "png",
             "v_mana": "Prismatic/v_mana.png",
-            "designer_notes": "<p>Common \u2014 <a href=\"https://scryfall.com/card/mrd/158/copper-myr\">Copper Myr</a>, <a href=\"https://scryfall.com/card/mrd/180/gold-myr\">Gold Myr</a>, <a href=\"https://scryfall.com/card/mbs/110/ichor-wellspring\">Ichor Wellspring</a>, <a href=\"https://scryfall.com/card/mrd/187/iron-myr\">Iron Myr</a>, <a href=\"https://scryfall.com/card/mrd/191/leaden-myr\">Leaden Myr</a>, <a href=\"https://scryfall.com/card/cmr/322/maelstrom-colossus\">Maelstrom Colossus</a>, <a href=\"https://scryfall.com/card/m12/212/manalith\">Manalith</a>, <a href=\"https://scryfall.com/card/mrd/241/silver-myr\">Silver Myr</a>, <a href=\"https://scryfall.com/card/mh1/235/universal-automaton\">Universal Automaton</a>, <a href=\"https://scryfall.com/card/5dn/165/wayfarers-bauble\">Wayfarer\u2019s Bauble</a>\nUncommon \u2014 <a href=\"https://scryfall.com/card/dom/220/jhoiras-familiar\">Jhoira\u2019s Familiar</a>, <a href=\"https://scryfall.com/card/mrd/201/loxodon-warhammer\">Loxodon Warhammer</a>, <a href=\"https://scryfall.com/card/m20/230/manifold-key\">Manifold Key</a>, <a href=\"https://scryfall.com/card/som/174/memnite\">Memnite</a>, <a href=\"https://scryfall.com/card/5dn/143/pentad-prism\">Pentad Prism</a>, <a href=\"https://scryfall.com/card/chk/268/senseis-divining-top\">Sensei\u2019s Divining Top</a>, <a href=\"https://scryfall.com/card/dst/140/skullclamp\">Skullclamp</a>, <a href=\"https://scryfall.com/card/uds/139/thran-dynamo\">Thran Dynamo</a>, <a href=\"https://scryfall.com/card/ice/343/urzas-bauble\">Urza\u2019s Bauble</a>, <a href=\"https://scryfall.com/card/dst/160/whispersilk-cloak\">Whispersilk Cloak</a>\nRare \u2014 <a href=\"https://scryfall.com/card/mh2/219/academy-manufactor\">Academy Manufactor</a>, <a href=\"https://scryfall.com/card/dom/217/helm-of-the-host\">Helm of the Host</a>, <a href=\"https://scryfall.com/card/mrd/245/solemn-simulacrum\">Solemn Simulacrum</a>, <a href=\"https://scryfall.com/card/ori/240/sword-of-the-animist\">Sword of the Animist</a>, <a href=\"https://scryfall.com/card/aer/181/walking-ballista\">Walking Ballista</a>\nMythic \u2014 <a href=\"https://scryfall.com/card/lci/249/chimil-the-inner-sun\">Chimil, the Inner Sun</a>, <a href=\"https://scryfall.com/card/bro/240/portal-to-phyrexia\">Portal to Phyrexia</a>, <a href=\"https://scryfall.com/card/ltr/246/the-one-ring\">The One Ring</a></p>"
+            "designer_notes": "<p>Common \u2014 [Copper Myr](https://scryfall.com/card/mrd/158/copper-myr), [Gold Myr](https://scryfall.com/card/mrd/180/gold-myr), [Ichor Wellspring](https://scryfall.com/card/mbs/110/ichor-wellspring), [Iron Myr](https://scryfall.com/card/mrd/187/iron-myr), [Leaden Myr](https://scryfall.com/card/mrd/191/leaden-myr), [Maelstrom Colossus](https://scryfall.com/card/cmr/322/maelstrom-colossus), [Manalith](https://scryfall.com/card/m12/212/manalith), [Silver Myr](https://scryfall.com/card/mrd/241/silver-myr), [Universal Automaton](https://scryfall.com/card/mh1/235/universal-automaton), [Wayfarer\u2019s Bauble](https://scryfall.com/card/5dn/165/wayfarers-bauble)</p>\n<p>Uncommon \u2014 [Jhoira\u2019s Familiar](https://scryfall.com/card/dom/220/jhoiras-familiar), [Loxodon Warhammer](https://scryfall.com/card/mrd/201/loxodon-warhammer), [Manifold Key](https://scryfall.com/card/m20/230/manifold-key), [Memnite](https://scryfall.com/card/som/174/memnite), [Pentad Prism](https://scryfall.com/card/5dn/143/pentad-prism), [Sensei\u2019s Divining Top](https://scryfall.com/card/chk/268/senseis-divining-top), [Skullclamp](https://scryfall.com/card/dst/140/skullclamp), [Thran Dynamo](https://scryfall.com/card/uds/139/thran-dynamo), [Urza\u2019s Bauble](https://scryfall.com/card/ice/343/urzas-bauble), [Whispersilk Cloak](https://scryfall.com/card/dst/160/whispersilk-cloak)</p>\n<p>Rare \u2014 [Academy Manufactor](https://scryfall.com/card/mh2/219/academy-manufactor), [Helm of the Host](https://scryfall.com/card/dom/217/helm-of-the-host), [Solemn Simulacrum](https://scryfall.com/card/mrd/245/solemn-simulacrum), [Sword of the Animist](https://scryfall.com/card/ori/240/sword-of-the-animist), [Walking Ballista](https://scryfall.com/card/aer/181/walking-ballista)</p>\n<p>Mythic \u2014 [Chimil, the Inner Sun](https://scryfall.com/card/lci/249/chimil-the-inner-sun), [Portal to Phyrexia](https://scryfall.com/card/bro/240/portal-to-phyrexia), [The One Ring](https://scryfall.com/card/ltr/246/the-one-ring)</p>"
         },
         {
             "card_name": "Cosmos Colonist",
@@ -39479,7 +39479,8 @@
             "rotated": false,
             "notes": "TODO it's a haiku",
             "image_type": "png",
-            "v_mana": "Prismatic/v_mana.png"
+            "v_mana": "Prismatic/v_mana.png",
+            "designer_notes": "<p>The card text forms a haiku. Lifeloss is predicated on the number of Clues you own.</p>"
         },
         {
             "card_name": "Immortal Investigation",
@@ -42010,7 +42011,7 @@
             "color_identity": "BR",
             "cost": "",
             "rules_text": "As this land enters, you may reveal a Swamp\nor Mountain card from your hand. If you don't, this land enters tapped.\n{T}: Add {B} or {R}.",
-            "flavor_text": "[i]It is risky business, but scavenging can pay big\n\u2014or it can be deadly.[/i]",
+            "flavor_text": "[i]It is risky business, but scavenging can pay big\u2014or it can be deadly.[/i]",
             "pt": "",
             "special_text": "",
             "shape": "normal",
@@ -43782,7 +43783,8 @@
             "rotated": false,
             "notes": "",
             "image_type": "png",
-            "v_mana": "Prismatic/v_mana.png"
+            "v_mana": "Prismatic/v_mana.png",
+            "designer_notes": "<p>Star power (\ud83c\udf20) is a new kind of counter. When a creature with one or more star counters on it dies, those counters are put on another target creature you control. They have no inherent rules text.</p>"
         },
         {
             "card_name": "All in Good Fun",
@@ -43805,7 +43807,8 @@
             "rotated": false,
             "notes": "",
             "image_type": "png",
-            "v_mana": "Prismatic/v_mana.png"
+            "v_mana": "Prismatic/v_mana.png",
+            "designer_notes": "<p>Star power (\ud83c\udf20) is a new kind of counter. When a creature with one or more star counters on it dies, those counters are put on another target creature you control. They have no inherent rules text.</p>"
         },
         {
             "card_name": "Glory Fiend",
@@ -43828,7 +43831,8 @@
             "rotated": false,
             "notes": "",
             "image_type": "png",
-            "v_mana": "Prismatic/v_mana.png"
+            "v_mana": "Prismatic/v_mana.png",
+            "designer_notes": "<p>Star power (\ud83c\udf20) is a new kind of counter. When a creature with one or more star counters on it dies, those counters are put on another target creature you control. They have no inherent rules text.</p>"
         },
         {
             "card_name": "Burn in the Spotlight",
@@ -43851,7 +43855,8 @@
             "rotated": false,
             "notes": "",
             "image_type": "png",
-            "v_mana": "Prismatic/v_mana.png"
+            "v_mana": "Prismatic/v_mana.png",
+            "designer_notes": "<p>Star power (\ud83c\udf20) is a new kind of counter. When a creature with one or more star counters on it dies, those counters are put on another target creature you control. They have no inherent rules text.</p>"
         },
         {
             "card_name": "Nanawa Eversong",
@@ -43909,7 +43914,8 @@
             "rotated": false,
             "notes": "\n",
             "image_type": "png",
-            "v_mana": "Prismatic/v_mana.png"
+            "v_mana": "Prismatic/v_mana.png",
+            "designer_notes": "<p>Star power (\ud83c\udf20) is a new kind of counter. When a creature with one or more star counters on it dies, those counters are put on another target creature you control. They have no inherent rules text.</p>"
         },
         {
             "card_name": "Fall from Favor",
@@ -43978,7 +43984,8 @@
             "rotated": false,
             "notes": "",
             "image_type": "png",
-            "v_mana": "Prismatic/v_mana.png"
+            "v_mana": "Prismatic/v_mana.png",
+            "designer_notes": "<p>Star power (\ud83c\udf20) is a new kind of counter. When a creature with one or more star counters on it dies, those counters are put on another target creature you control. They have no inherent rules text.</p>"
         },
         {
             "card_name": "Magical Consequences",
@@ -44059,7 +44066,8 @@
             "rotated": false,
             "notes": "\n",
             "image_type": "png",
-            "v_mana": "Prismatic/v_mana.png"
+            "v_mana": "Prismatic/v_mana.png",
+            "designer_notes": "<p>Star power (\ud83c\udf20) is a new kind of counter. When a creature with one or more star counters on it dies, those counters are put on another target creature you control. They have no inherent rules text.</p>"
         },
         {
             "card_name": "Siphon Blade",
@@ -44082,7 +44090,8 @@
             "rotated": false,
             "notes": "",
             "image_type": "png",
-            "v_mana": "Prismatic/v_mana.png"
+            "v_mana": "Prismatic/v_mana.png",
+            "designer_notes": "<p>Star power (\ud83c\udf20) is a new kind of counter. When a creature with one or more star counters on it dies, those counters are put on another target creature you control. They have no inherent rules text.</p>"
         },
         {
             "card_name": "Fall from Grace",
@@ -44140,7 +44149,8 @@
             "rotated": false,
             "notes": "\n",
             "image_type": "png",
-            "v_mana": "Prismatic/v_mana.png"
+            "v_mana": "Prismatic/v_mana.png",
+            "designer_notes": "<p>Star power (\ud83c\udf20) is a new kind of counter. When a creature with one or more star counters on it dies, those counters are put on another target creature you control. They have no inherent rules text.</p>"
         },
         {
             "card_name": "Miwa, Questioning",
@@ -44175,7 +44185,8 @@
             "rotated": false,
             "notes": "\n",
             "image_type": "png",
-            "v_mana": "Prismatic/v_mana.png"
+            "v_mana": "Prismatic/v_mana.png",
+            "designer_notes": "<p>Star power (\ud83c\udf20) is a new kind of counter. When a creature with one or more star counters on it dies, those counters are put on another target creature you control. They have no inherent rules text.</p>"
         },
         {
             "card_name": "Yuuki, Hopeful Student",
@@ -44314,7 +44325,8 @@
             "rotated": false,
             "notes": "",
             "image_type": "png",
-            "v_mana": "Prismatic/v_mana.png"
+            "v_mana": "Prismatic/v_mana.png",
+            "designer_notes": "<p>Star power (\ud83c\udf20) is a new kind of counter. When a creature with one or more star counters on it dies, those counters are put on another target creature you control. They have no inherent rules text.</p>"
         },
         {
             "card_name": "Farseek",
@@ -44360,7 +44372,8 @@
             "rotated": false,
             "notes": "",
             "image_type": "png",
-            "v_mana": "Prismatic/v_mana.png"
+            "v_mana": "Prismatic/v_mana.png",
+            "designer_notes": "<p>Star power (\ud83c\udf20) is a new kind of counter. When a creature with one or more star counters on it dies, those counters are put on another target creature you control. They have no inherent rules text.</p>"
         },
         {
             "card_name": "Abandoned Forge",
@@ -44383,7 +44396,8 @@
             "rotated": false,
             "notes": "",
             "image_type": "png",
-            "v_mana": "Prismatic/v_mana.png"
+            "v_mana": "Prismatic/v_mana.png",
+            "designer_notes": "<p>Star power (\ud83c\udf20) is a new kind of counter. When a creature with one or more star counters on it dies, those counters are put on another target creature you control. They have no inherent rules text.</p>"
         },
         {
             "card_name": "Abandoned Canal",
@@ -44406,7 +44420,8 @@
             "rotated": false,
             "notes": "",
             "image_type": "png",
-            "v_mana": "Prismatic/v_mana.png"
+            "v_mana": "Prismatic/v_mana.png",
+            "designer_notes": "<p>Star power (\ud83c\udf20) is a new kind of counter. When a creature with one or more star counters on it dies, those counters are put on another target creature you control. They have no inherent rules text.</p>"
         },
         {
             "card_name": "Blissful Overgrowth",
@@ -52186,7 +52201,7 @@
             "number": 554,
             "color_identity": "UB",
             "cost": "{1}{U}{B}",
-            "rules_text": "Flash\nVigilance\nWhen this creature enters and whenever you cast your first spell during each opponent's turn, you may pay 2 life. If you do, draw a card.\nWhenever an opponent draws their second card\neach turn, they lose 2 life.",
+            "rules_text": "Flash\nVigilance\nWhen this creature enters and whenever you cast your first spell during each opponent's turn, you may pay 2 life. If you do, draw a card.\nWhenever an opponent draws their second card each turn, they lose 2 life.",
             "flavor_text": "[i][/i]",
             "pt": "2/2",
             "special_text": "",
@@ -52370,7 +52385,7 @@
             "number": 622,
             "color_identity": "UR",
             "cost": "{U}{R}",
-            "rules_text": "Vanishing 2 [i](This creature enters with two time counters on it. At the beginning of your upkeep, remove a time counter from it. When the last is removed, sacrifice it.)[/i]\nProwess, prowess [i](Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn twice.)[/i]\nWhenever you put one or more time counters on\na card, spell, or permanent, put a time counter on Figra.",
+            "rules_text": "Vanishing 2 [i](This creature enters with two time counters on it. At the beginning of your upkeep, remove a time counter from it. When the last is removed, sacrifice it.)[/i]\nProwess, prowess [i](Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn twice.)[/i]\nWhenever you put one or more time counters on a card, spell, or permanent, put a time counter on Figra.",
             "flavor_text": "[i][/i]",
             "pt": "2/2",
             "special_text": "",
@@ -52462,7 +52477,7 @@
             "number": 751,
             "color_identity": "UG",
             "cost": "{X}{G}{U}",
-            "rules_text": "Return target permanent you control with mana value X or less to your hand. When\nyou do, you may put a differently named permanent card with mana value X or less from your hand onto the battlefield tapped. If the returned permanent had counters on it and you put a permanent onto the battlefield this way, put those counters onto that permanent.",
+            "rules_text": "Return target permanent you control with mana value X or less to your hand. When you do, you may put a differently named permanent card with mana value X or less from your hand onto the battlefield tapped. If the returned permanent had counters on it and you put a permanent onto the battlefield this way, put those counters onto that permanent.",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
@@ -52508,7 +52523,7 @@
             "number": 746,
             "color_identity": "RG",
             "cost": "{1}{R}{G}",
-            "rules_text": "At the beginning of combat, this creature\ngains trample and haste until end of turn if its power is greater than its base power.\nWhenever a land enters or leaves the battlefield, this creature gets +1/+0 until end of turn.",
+            "rules_text": "At the beginning of combat, this creature gains trample and haste until end of turn if its power is greater than its base power.\nWhenever a land enters or leaves the battlefield, this creature gets +1/+0 until end of turn.",
             "flavor_text": "[i][/i]",
             "pt": "3/3",
             "special_text": "",
