@@ -1,4 +1,2035 @@
-﻿VERSION 5 CHANGELOG
+﻿VERSION 7 CHANGELOG
+====================
+
+Lust the Lascivious added.
+
+Lust the Laviscious removed.
+
+
+VERSION 6 CHANGELOG
+====================
+
+
+
+Spiral Monolith
+
+Ringed Monolith
+
+Mirror Monolith
+
+Blasted Monolith
+
+Storm Monolith
+
+Weeping Monolith
+
+Fingal, Weary Explorer
+
+Cruin Cragak
+
+Pyrolize
+
+Gladeseye
+
+Titanshell Tortoise
+
+Bartering Circle
+
+Hollow Golem
+
+Winter Solstice Band Bard
+
+Cassion Andor, Rogue One
+
+Hide from the Ringwraiths
+
+Eowyn's Triumph
+
+Cassion Andor, Axis Network
+
+Multiverse Coalition
+
+Crème Brûléemental
+
+Head of the Hearth
+
+Scarecrow
+
+Eowyn's Triumph
+
+Culpability Bickering
+
+Colossal Kavu
+
+Illusive Camarid
+
+The Nimbus Queen
+
+The Hunger Queen
+
+The Daybreak Queen
+
+The Reaper Queen
+
+The Peregrine Queen
+
+Defensive Hex
+
+Oyster Dredging
+
+Snowmageddon
+
+Overflowing Eggbasket
+
+Sigil of Tortoise
+
+Festive Starrix
+
+Addmiral Addison
+
+Double Dribble
+
+Legal Nightmare
+
+Spirited Waltz
+
+Arcane Mutation
+
+Extra Credit
+
+Rebound
+
+Snowlight Summoner
+
+Omnipresent Badger
+
+Conquest of Glacier Point
+
+Beatrice, the Black Dread
+
+Catkeeper Sprite
+
+Ongoing Augury
+
+Ongoing Aggression
+
+Spirit
+
+Cat
+
+Jace
+
+Dragon
+
+Copy
+
+Virtuous Role
+
+Omnipresent Rat
+
+Omnipresent Bird
+
+Mox Pearl
+
+Spirit
+
+Supreme Rectification
+
+Toshiro's Scheme
+
+Is'haq's Exile
+
+Tulip Mania
+
+Pasqualina Belpaese
+
+Pug in Distress
+
+Bumbling Alien
+
+Docile Yeti
+
+Imelda Belpaese
+
+William Watch
+
+Fluttering Bat
+
+Gravedigger's Tools
+
+Moaning Mummy
+
+Phage, Untouchable
+
+Rose De Infernas
+
+Agibbizon, King Destroyer
+
+Guy Spelunky, Spelunker
+
+Poppea Pecorina
+
+Antonio Belpaese
+
+Intrepidation
+
+Old Bitey, Diver's Bane
+
+Avatar of Amalgamation
+
+Cazar, Rhetorician
+
+Chaos, Primordial Origin
+
+Charon, Stygian Boatswain
+
+Hades, God of the Dead
+
+Hecate, the Crossroads Witch
+
+Hermes, the Psychopomp
+
+Manfred Tunnel, Tunnel Man
+
+Megaera, First of the Furies
+
+Melinoë, Agent of Change
+
+Nemesis, Retribution Incarnate
+
+Persephone, Verdure Goddess
+
+Stern Shopkeeper
+
+Yeti King, Abominable
+
+Zagreus Underworld Prince
+
+Avatar Infernas
+
+Booncrow, the Skulkinfriend
+
+Golden Idol
+
+Tolaria, Tomb of Urza
+
+Kisle-caz, Insightful Snitch
+
+Povstalzi Shock Trooper
+
+Netrunner
+
+Extorting Blackmailer
+
+Communication Station
+
+Hack On-Board Computer
+
+Weapons Locker
+
+L.S.S. Razia
+rules_text: At the beginning of your upkeep, create a 1/1 colorless Thopter artifact creature token with flying.
+Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery.)[/i]
+[level 6+] Flying, vigilance, haste
+L.S.S. Razia's power is equal to the number of charge counters on it. [*/3]
+ => At the beginning of your upkeep, create a 1/1 colorless Thopter artifact creature token with flying.
+Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 6+.)[/i]
+[level 6+] Flying, vigilance, haste
+L.S.S. Razia's power is equal to the number of charge counters on it. [*/3]
+
+special_text: At the beginning of your upkeep, create a 1/1 colorless Thopter artifact creature token with flying.
+Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery.)[/i]
+[level 6+] Flying, vigilance, haste
+L.S.S. Razia's power is equal to the number of charge counters on it. [*/3]
+ => At the beginning of your upkeep, create a 1/1 colorless Thopter artifact creature token with flying.
+Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 6+.)[/i]
+[level 6+] Flying, vigilance, haste
+L.S.S. Razia's power is equal to the number of charge counters on it. [*/3]
+
+
+Syphon Funds
+
+Decrypt
+
+Chaos Drive
+
+Credit
+
+Novy Sunhome
+
+Squid Games
+
+Desperate Fugitive
+
+Evelyn, Herald of Horrors
+
+Simul, Krasis Artisan
+
+Tara, Formerly: Shrike
+
+V, Justiciar Quartermaster
+
+The World is Theirs
+
+Bridget, the Final Girl
+
+Machinating Pawn
+
+The Endless Game
+
+Light Cycle
+
+Ares, Program Manifest
+
+Jetwall
+
+Spayr, Merchant of Esoterics
+
+Cosmos Colonist
+
+Noelle, Lost in the Snow
+
+Fracture Psyche
+
+Snowgrave
+
+Nihilar, Null Factor
+
+Snow-Covered Command Tower
+
+Food
+
+Food
+
+Aboyeur Abjurist
+
+Fathomless Emissary
+
+Fox of the Ashen Plain
+
+Rust-Wrought Excavator
+
+Petite Paladin
+
+Tusk Shield
+
+Outwood Detainer
+
+Cragside Wanderer
+
+Swift Stormcaller
+
+Rihner, Flawless Tactician
+
+Deft Demonstration
+
+Kurain, Inspired Master
+
+Consult the Bones
+
+Zepa, Township Leader
+
+Tactical Analysis
+
+Endless Journey
+
+Cait, Travelling Tinkerer
+
+Miu, Master of Water
+
+Bravar, the Philosopher
+
+Momo, Scheming Tactican
+
+Soaring Seascout
+
+River Dragon
+
+Slinking Detective
+
+Disturbed Spellknife
+
+Two, Blood Sculptor
+
+Skraz, Hired Cutthroat
+
+Brutal Cut
+
+Judah, Usurper King
+
+Miskar, Dark Colt
+
+Spirited Séance
+
+Corpse Delver
+
+Backstreets Slink
+
+Tower Twister
+
+Alef, Wild Guide
+
+Delaney, Girl on Fire
+
+Artful Acrobatics
+
+Percival Stormcaller
+
+Fury of Souls
+
+Ignited Arrow
+
+Explosion Expert
+
+Show of Skill
+
+Bloodied Tracker
+
+Kerval, Fated Fire
+
+Outwood Oracle
+
+Cooperative Crooks
+
+Grimwater Gator
+
+Stis, Master of Earth
+
+Cloudpiercer Hydra
+
+Grimwater Dissenter
+
+Wild Ferocity
+
+Forest Guide
+
+Gemstone Excavator
+
+Allied Orchardist
+
+Resolute Wayfarer
+
+Dance for the Future
+
+Budding Trailblazer
+
+The Misfit Party
+
+Pagen, Unstable Alchemist
+
+Vara, Dockside Duelist
+
+Shia, Your Trusted Advisor
+
+Uth the Undefeated
+
+Selert, Bane of Varia
+
+Walcot, Your Right Hand
+
+Piper, Clairvoyant Songstress
+
+Groca, Waterwinder
+
+Sura, Earthshaper
+
+Rinara, Exotic Dealer
+
+Myrrh, Varia's Blade
+
+The Serpent Empress
+
+One, Rampant Packleader
+
+Nal, Silent Blade
+
+Svea, the Uniter
+
+Victor, at the Crossroads
+
+Three, Aspiring Packleader
+
+The Desert Storm
+
+The Indignant Vulture Gang
+
+Prismatic Archaeologist
+
+Terri, Eye of the Storm
+
+Wisened Elder
+
+Legend's Aspect
+
+Mysterious Breakthrough
+
+Fia, Throat of the City
+
+Sif, Fate's Cheater
+
+Arcane Innovator
+
+Pan, the First Hero
+
+Micah, Scavenging Wayfarer
+
+Ama, Generous Cultivator
+
+Polar Explorer
+
+Piren, Arcane Virtuoso
+
+Ives, Boneyard Trawler
+
+Venom Spit
+
+Kiri of a Thousand Battles
+
+Hungry Scrapgorger
+
+Undying Champion
+
+Starry Crag
+
+Outwood Refinery
+
+Fresh Horizons
+
+Skybound Grove
+
+Treacherous City
+
+Isolated Path
+
+Icy Monolith
+
+Volatile Highland
+
+Shrine Island
+
+Wayward Valley
+
+Air Strike
+
+Inky Investigation
+
+Immortal Investigation
+
+Improvised Investigation
+
+Inductive Investigation
+
+Hydra Jellyfish
+
+Memento Mori
+
+Break Under Pressure
+
+Spiritual Meditation
+
+Pro-Bending Beatdown
+
+Equalist Agenda
+
+Airbender Initiate
+
+Firebending Delinquent
+
+Sato Industries Biplane
+
+Asami Sato, Visionary
+
+Equalist's Gauntlets
+
+Lin, Metalbender's Legacy
+
+Do the Thing!
+
+Still the Tide
+
+Avatar Korra
+
+Cultist of the Eternal End
+
+Oppugnant Omens
+
+Brackmouth Inquirer
+
+Shatter the Fulcrum
+
+Wyrd Fate
+
+Agrypnia
+
+Despoilment
+
+Shadow over Duncaster
+
+Horrific Hunt
+
+Puissance
+
+Vennelfiend
+
+Shadowspawn of Groz
+
+Sepulcheral Screecher
+
+Swelling Excrescence
+
+Accursed Reliquarian
+
+Fulsome Lantern-Bearer
+
+Blessed of Yhzag
+
+Edge of Perdition
+
+Yhzag's Kyriakon
+
+Caliginous Gateway
+
+Horror
+
+Alarming Trapjaw
+
+Approach of the Shallow Glory
+
+Chimil Sundrop
+
+Cowering Sandwing
+
+Cripple the Mind
+
+Deserter of Tilonalli
+flavor_text: [i]“We have a new protector!”
+“After Phyrexian invaders and Mycotyrant swarms, we have been blessed with a new sun to give us strength!”LEGENDNAME>
+“What could possibly go wrong?”[/i] => [i]“We have a new protector!”
+“After Phyrexian invaders and Mycotyrant swarms, we have been blessed with a new sun to give us strength!”
+“What could possibly go wrong?”[/i]
+
+Divisive Raptor
+
+Enrage
+
+Glimmering Fledgling
+
+Hour of Rivalry
+
+Infant Regisaur
+
+Itzquinth, Made Shallow
+
+Kinjalli's Responders
+
+Marauder's Legacy
+
+Multiheaded Spineback
+
+Oltec Souvenir
+
+Orazca's Protection
+
+Retreat to the Core
+
+Saurian Wayfinders
+
+Stir the Skies
+
+Timely Rebound
+
+Warping Light
+
+Zetalpa, Defending Champion
+
+Ojer Shadow, Shallow Glory
+
+Solar Conflict
+
+Mindscape Elf
+
+Essence Drinker
+
+Fear of Whatsitdo
+
+Sanctum of the Dreamweaver
+
+Spark Devolution
+
+Vengeful Sharesoul
+
+Devout of Aurish-Auricha
+
+Devout of Dagh Oku
+
+Devout of Jazith Sha
+
+Devout of Kherek-Shaula
+
+Devout of Lynuzhi
+
+Devout of Rakhamezhi
+
+Devout of Syb'Saryxis
+
+Jace, Sharded One
+
+Way of Nimnura
+
+Spark Nurturer
+
+Theft of the Leylines
+
+Reveler of Secrets
+
+Altar of Dementia
+
+Angel of Suffering
+
+Arcane Signet
+
+Archfiend of Sorrow
+
+Army of the Damned
+
+Ash Barrens
+
+Blasphemous Act
+
+Bloodsoaked Champion
+
+Canyon Slough
+
+Cemetery Tampering
+
+Cityscape Leveler
+
+Command Tower
+
+Commercial District
+
+Corpse Connoisseur
+
+Creeping Renaissance
+
+Culling Ritual
+
+Daring Fiendbonder
+
+Dragonskull Summit
+
+Dread Return
+
+Extractor Demon
+
+Faithless Looting
+
+Festering Thicket
+
+Firelit Thicket
+
+Foreboding Ruins
+
+Formless Genesis
+
+Game Trail
+
+Graven Cairn
+
+Grisly Salvage
+
+Gutterbones
+
+Hedge Shredder
+
+Insidious Roots
+
+Millikin
+
+Mossfire Valley
+
+Mulch
+
+Necroblossom Snarl
+
+Out of the Tombs
+
+Path to the Festival
+
+Perennial Behemoth
+
+Purple Pentapus
+
+Raucous Theater
+
+Resentful Revelations
+
+Ripple of Undeath
+
+Road
+
+Roamer's Routine
+
+Rootbound Crag
+
+Runehorn Hellkite
+
+Savage Lands
+
+Scavenged Brawler
+
+Scrapwork Mutt
+
+Seasoned Pyromancer
+
+Seize the Day
+
+Shadowblood Ridge
+
+Sheltered Thicket
+
+Skull Prophet
+
+Skyclave Shade
+
+Smuggler's Surprise
+
+Sol Ring
+
+Stitcher's Supplier
+
+Strike it Rich
+
+Tapping at the Window
+
+Tenacious Underdog
+
+Terror Tide
+
+Timeless Witness
+
+Twillight Mire
+
+Undead Sprinter
+
+Underground Mortuary
+
+Viridescent Bog
+
+Visions of Ruin
+
+Wake to Slaughter
+
+Wight of the Reliquary
+
+Woodland Cemetery
+
+Wreck and Rebuild
+
+Apocalyptic Ravager
+
+Burrowing Centipede
+
+Carcass Preserver
+
+Closed Station
+
+Deserted Prison
+
+Hellsent Devastator
+
+Overrun Laboratory
+
+Pathological Outburst
+
+Railway Scavenger
+
+Scrapyard Scrapper
+
+Scrub, Wandering Scavenger
+
+Sewer Fleshwalker
+
+Sunriding Tamer
+
+The Warlord Triad
+
+Urban Reclamation
+
+Experimental Harvester
+
+Welcoming Celestial
+
+Wings of Devastation
+
+Objection!
+
+Kazo, Familiar Binder
+
+Avenging Vigilante
+
+Vaelzura, Hunger Between Worlds
+
+Beat the Dragon, Save the Day
+
+Blissful Riverbank
+
+Re-Debut
+
+All in Good Fun
+
+Glory Fiend
+
+Burn in the Spotlight
+
+Nanawa Eversong
+
+Star Trainee
+
+Fall from Favor
+
+Social Exclusion
+
+Star Syphon
+
+Magical Consequences
+
+Further the Cause
+
+Ninni, Breakout Star
+
+Siphon Blade
+
+Fall from Grace
+
+Haruka, Unknowing
+
+Miwa, Questioning
+
+Yuuki, Hopeful Student
+
+Hodone, Questioning
+
+Purestar Recruit
+
+Lana, Blade of the Pure
+
+Lara, Tender of Stars
+
+Farseek
+
+Abandoned Forestway
+
+Abandoned Forge
+
+Abandoned Canal
+
+Blissful Overgrowth
+
+Blissful Peak
+
+Hope
+
+Surprise
+
+Primity
+
+Verisimilitude
+
+Time
+
+Nomad of the Meadow
+
+Blossoming Lotus
+
+Delta
+
+Equiliuqe, the Communal Town
+rules_text: This land enters tapped.
+{T}: Add {G}, {W}, or {U}.
+Paradox — Sacrifice this land: Draw a card. Activate only if you've cast a spell from anywhere other than your hand this turn. [i](You may cast this spell with different mana cost, color, and size. It keeps its abilities and types and gains abilities in square brackets.)[/i] => This land enters tapped.
+{T}: Add {G}, {W}, or {U}.
+[i]Paradox[/i] — Sacrifice this land: Draw a card. Activate only if you've cast a spell from anywhere other than your hand this turn.
+
+Trick
+
+Maxim of Rationality
+
+Curiruc, the Delibrate
+
+Maxim of Preservation
+
+Maxim of Development
+
+Maxim of Pleasure
+
+Maxim of Community
+
+Unwavering Faith
+
+Combat Crescendo
+
+Piteous Journey
+
+Cerebral Connection
+
+Evolution's Advance
+
+Peacesinger
+
+Path to Exile
+
+Wandering Troubadour
+
+Helebim, the Singing Prince
+
+Sangam, God of Harmony
+
+Tilose, of the Golden Flute
+
+Exiled Chronicler
+
+Heroic Troubadour
+
+Keferebrum Sadlad Butnem
+
+Lingering Minstrel
+
+Caterwauling Poet
+
+Composer of Spring
+
+Masked Minstrel
+
+Peaceful Tune
+
+Entrancing Performance
+
+Ribbiting Performer
+
+Vicious Violinist
+
+Prophet of the Wild
+
+Lesin, Dreaming Fiddler
+
+New Year's Festival
+
+Rousing Violinist
+
+Curious Lutenist
+
+Sweet Songstress
+
+Funeral Chant
+
+Blasphemous Act
+
+Shining Talent
+
+Dalan, Dream Singer
+
+Tiny Troubadour
+
+Tragic Bard
+
+Lost in the Sound
+
+Folk Hero
+
+Arcane Signet
+
+Sol Ring
+
+Song of Fortune
+
+Adaptive Automaton
+
+Nature's Lore
+
+Herald of Triumph
+
+Blossoming Singer
+
+Talisman of Impulse
+
+Scathing Wisequack
+
+Vitalizing Percussionist
+
+Talisman of Conviction
+
+Talisman of Unity
+
+Rousing Jester
+
+Voice of Victory
+
+Eternal Muse
+
+Command Tower
+
+Thriving Heath
+
+Jungle Temple
+
+Thriving Grove
+
+Thriving Bluff
+
+Idyllic Wilds
+
+Sundown Pass
+
+Overgrown Farmland
+
+Rockfall Vale
+
+Hopeful Balladeer
+
+Swords to Plowshares
+
+Song of the Dryads
+
+Perennial Pianist
+
+Talented Earthcaller
+
+Joyous Harpy
+
+Soria, Aspiring Playwright
+
+Ash Barrens
+
+Fabled Passage
+
+Temple of Plenty
+
+Temple of Abandon
+
+Temple of Victory
+
+Path of Ancestry
+
+Spectator Seating
+
+Spire Garden
+
+Bountiful Promenade
+
+Unclaimed Territory
+
+Cliff Fortress
+
+Mountain Town
+
+Harmonious Village
+
+Wolf Singer
+
+Metallic Wayfarer
+
+Awakened Blaze
+
+Extoller of Trauma
+
+Dreadshaper
+
+Thunderous Raptor
+
+Soul of Horizons
+
+Spirited Welder
+
+Soul of Dominion
+
+Tomebound Scholar
+
+Mirror Treachery
+
+Static Chaser
+
+Aetherborn Reveler
+
+Malignant Chitin
+
+Flametongue Instructor
+
+Rhox Aescetic
+
+Confluence of Ages
+
+Year of the Goat
+
+The Druid and the Nymph
+
+The Moon Door
+
+The Swan Princess
+
+Through the Dark Woods
+
+When Summer Came
+
+The Magical Menagerie
+
+The Wondrous Library
+
+The Demon and the Witch
+
+Elspeth Conquers Death
+
+Spirit
+
+Wolf
+
+Elemental
+
+Bird
+
+Warrior
+
+Spamton, Big Shot
+type: Legendary Creature => Legendary Creature — Construct
+
+Unignorable Splendor
+
+He's All In
+
+Peddler of Delicacies
+
+Expendable Subject
+
+Rat King, Grizzled Monarch
+
+Vylannea, Storied Elder
+
+Nyx, Mother of Dragons
+
+Dragon Army
+
+Raye, Feathered Mayhem
+
+Herald of Dragons
+
+Avaryen, Its Eyes Venomous
+
+Pearl, Faithful Inventor
+
+Garnet, Fist of Destiny
+
+Liora, the Dreamweaver
+
+Beira, Frosty Friend
+
+Karo Huntsman
+
+Archon of Frostbite
+
+Fear of Cold
+
+Thrazgar, the Boon Bear
+
+Grýla, Winter Witch
+
+In from the Cold
+
+Mintvale Hearthguard
+
+Dead of Winter
+
+Zatra, Wings of Frost
+
+Providence, the Curator
+
+Mithrix, the Sculptor
+
+Interstellar Desk Plant
+
+Ceremonial Dagger
+
+Providence, the Betrayer
+
+Mithrix, King of Nothing
+
+A Moment, Fractured
+
+Imprisoned in the Moon
+
+A Shared Ambition
+
+Petrichor V
+
+Beads of Fealty
+
+Echo of Providence
+
+Acrid, Noxious Stowaway
+
+Stone Golem
+
+Monument to Endurance
+
+Magma Worm
+
+Hour of Reckoning
+
+Loader, Exo-Grappler
+
+Wurm
+
+Chimera
+
+Petal
+
+Benax, Myr Engineer
+
+Manic Rock
+
+Fourtified Ship
+
+Autopilot
+
+Switch Gear
+
+Forgotten Old Thing
+
+Encase in Memory
+
+Plea for the Unforgivable
+
+Anvil-Striker Genius
+
+Grief-Struck Widow
+
+Snatched Victory
+
+Calculated Catastrophe
+
+The Dwarven Schism
+
+Malthu, Warlord of Dochari
+
+The Final Chrysalis
+
+The Unknown
+
+Zephyrus Mech
+
+Massacre Girl, So Confusing
+
+Let It All Go
+
+Superbloom
+
+Night Mover
+
+Break Stuff
+
+A Christmas Carol
+
+Brokers Recruiter
+
+Graveyard Investigation
+
+Clue
+
+Dark Witch of Ual
+
+Lorehold Medium
+
+Whitecap Stampede
+
+Hazelnut Flotilla
+
+A Thorough Spring Cleaning
+
+Flamesilk Weaver
+
+Stand Defiant or Submit
+
+Stripe Rider of Kerzak
+
+Eternal Eye Schemer
+
+Woolly Pachyderm
+
+In the Claws of the Killbot!
+
+Phyton Enhancer
+
+Lizard Man from Maculon V
+
+Cumulus Spirit
+
+Bontgim Trade Airship
+
+Far World Agent
+
+Illuvian Threadmaster
+
+League Operator
+
+What Leaks from the Mind
+
+Ceral Pulsar Projectors
+
+Raided by the Zekon Corps
+
+Hunger
+
+Mournful Blight
+
+Muck Wallower
+
+Mudbasin Revenant
+
+Reborn in Ichor
+
+Autumn Winds
+
+Whistle of the North Wind
+
+Hound of the Harvest
+
+Weather the Seasons
+
+Rimecaller
+
+Stir in Unrest
+
+Entwined Hollow
+
+75th Street Delinquents
+
+Hold Up the Monorail
+
+Maximo, Indulgent Kingpin
+
+Reaver of Mogis
+
+Beseech the Night
+
+Gleaming Starwing
+
+Chitin Pulverizer
+
+Whispering Gauntlet
+
+Dozing Owlet
+
+Jetstream Courier
+
+OS-CaR, Dune Treader
+
+Alcria, Evermist
+
+MAIN()
+
+Cantorran Skullbreaker
+
+Ixrath, Lord of Unbeing
+
+Batman, Steel Vigilante
+
+The Flash, Hypersonic
+
+Sunder the Forged World
+
+Codie, Angsty Index
+
+Hedrophile Behemoth
+
+Anticipation
+
+Aggressive Regression
+
+Hunted Ichorlings
+
+Synchronize
+
+Callous Harvester
+
+Snake Eyes
+
+Reclaim Orn
+
+Desolation Tide
+
+District Winder
+
+Fogblinker
+
+Bonder's Pride
+
+The Knight, Discarded Vessel
+
+Zagreus, Underworld Prince
+
+Kyogre, the Sea Basin
+
+Groudon, the Continent
+
+Paranoia
+
+Vastlands Watcher
+
+Red-Eye Watcher
+
+Neighborhood Watch
+
+Akis the Unseeing
+
+Okulo, Vested Watcher
+
+Eyes on You
+
+Vigilant Familiar
+
+Field of Vision
+
+Ophanim of Visions
+
+Jakh, Ritual Archivist
+
+Keeper of Sight
+
+Eye
+
+Judging Eye
+
+Harsh Sunlight
+
+Heavy Rain
+
+Defy Inevitability
+
+Recollection of Flames
+
+The Outlaw
+
+Susie, the Monster
+
+Ralsei, the Prince
+
+Kris, the Human
+
+Flowery, the Flower Man
+
+Bullet Pattern
+
+Nihilist's Proxy
+
+Coralight Miner
+
+Kojirou and Musashi
+
+Joan, Who Found the Gate
+
+Horizon Tropics
+
+The Underworld
+
+Shape in the Trees
+
+Stalking Trickster
+
+Dreadfinder Mouse
+
+Knight of the Grove
+
+The Cauldron Calls
+
+Knightsbane Griffin
+
+Embereth Ignition
+
+Obyra's Second
+
+Vantress Watchers
+
+Peter, Redeemed Wolf
+
+To Protect Ardently
+
+Persistent Widow
+
+Sun's Bloom Apostle
+
+Human
+
+The Bovine Ghoti
+
+A Thousand Cuts
+
+Catch the Scent
+
+Sweet Suffering
+
+Disregard Authority
+
+The Ruination
+
+The Shadow Isles
+
+Acrobatics
+
+Comprehend Insignificance
+
+Timeline Breach
+
+Temporal Displacement
+
+Ancient Monitor
+
+Cornered Scrap-Ripper
+
+Raider's Savagery
+
+Cal Es, Reluctant Leader
+
+Taker of Warmth
+
+Gristlesower
+
+Event Horizon Chronicler
+
+Frigid Reception
+
+Figra, Unwilling Witness
+
+Hold Off
+
+Telat, Student of History
+
+Winter Eclipse
+
+Seamless Extraction
+
+Flourishing Decay
+
+Running Dune
+
+Peakbound Authority
+
+Rusted War-Colossus
+
+Crafty Fixer
+
+Dorky Explorer
+
+Loot the Crypt
+
+Charming Helmswoman
+
+Wheel Hijacker
+
+Dead Man's Command
+
+Flesh of Alara
+
+Sprouting Forest
+
+Blood of Alara
+
+Sprouting Island
+
+Soul of Alara
+
+Sprouting Plains
+
+Bone of Alara
+
+Sprouting Swamp
+
+Nail of Alara
+
+Sprouting Mountain
+
+Ashiok, Where Screams Go Unheard
+
+Prosophia, Planemother
+
+Dredge to Life
+
+Omencat of Creeping Doom
+
+Street Spirit
+
+In the Belly of the Beast
+
+High and Dry
+
+Weird Fish
+
+Dr. Jymim Whoo, Carbonist
+
+Jymim's Rock
+
+Jymim's Decisive Battle
+
+Stonefolk's Lotus Flower
+
+Bloom Anew
+
+Karmic Guard
+
+Planemother's Effigy
+
+Lost in Pareeden
+
+Majestic Bodysnatcher
+
+Omnipresence
+
+Song of Exit
+
+Climb Up a Wall
+
+Stonefolk Guardian
+
+Gula Monster
+
+Food
+
+Demis, Avid Learner
+
+Stonefolk Sculptor
+
+Radialhead Rattler
+
+Omencat of Right Places
+
+Overvivid Gravity Reversal
+
+Rainbow's Reach Omencat
+
+Mid-Party Omen
+
+Slowjam Cougar
+
+Shrine
+
+Pareeden Keeper
+
+Joy to Life
+
+Sense
+
+Hallowed Nightguard
+
+Queen's Gardens
+
+Fungal Wastes
+
+City of Tears
+
+Crystal Peak
+
+Eroding Bay
+
+Don Guardonte, False Knight
+
+Growing Forts
+
+Lo'e, Who Warms and Scorches
+
+Pathstriker
+
+Tomb Thief's Hailer
+
+Modified Bodyguards
+
+Adventurous Vanguard
+
+Greenpath Shrine
+
+Bend the Crossroads
+
+Jhydell, Mixologist
+
+Eerie Baiter
+
+There, There
+
+Mountain Goats
+
+King Grizzly
+
+L.W. Zard, Utterly Vanished
+
+Fallen London
+
+Archangel's Charm
+
+Ozolith, Irradiated Monolith
+
+Cloudopus
+
+Baylen, the Underhanded
+
+Maha, the Rising Horizon
+
+Finneas, Wild Eye
+
+Bumper Crop
+
+Kwain, Chastizing Chaser
+
+The Renowned Kingclaw
+
+Balero, the Sun
+
+Senseless Violence
+
+Wander Deeper
+
+See the Branched Path
+
+Rakish Mists
+
+Ephemeral Artifice
+
+Faesworn Kitsune
+
+Nephalia Privateer
+
+Reforge the Mold
+
+Rourozz the Splitfang
+
+The Archfey Demands Dues
+
+Curse of the Ferrovore
+
+Laughs in the Mists
+
+Minute Cryptic
+
+Icebreaker Wurm
+
+Haywire Servitor
+
+Overloaded Raptor
+
+Boros Strike Team
+
+Dragged from the Dregs
+
+Buckwild Field Tester
+
+Grand Procession
+
+Iceborne Predecessor
+
+Case Archivist
+
+Thopter
+
+Eye in the Sky
+
+Cocky Apprentice
+
+Refulgent Luminary
+
+Killer of Fun
+
+Krazak the Fixer
+
+The Roamer Between
+
+Imperial Agenda
+
+Tesselasynthesis
+
+Witira of the Crossroads
+
+Vault of Endless Wonders
+
+Terrapod
+
+Apostle of the End
+
+Regiment XII Devout
+
+Rotting Convert
+
+Melrigan Silverknight
+
+Trench Brain
+
+Fated Pilgrimage
+
+Herald of the Last Storm
+
+Wandering Cathedral
+
+Grimstalker Revenant
+
+Captain of New Ephesia
+
+Ashgrave Repentant
+
+Detonation Damsel
+
+Throw Wide the Gates
+
+Trumpet
+
+Talon Whirlwind Marche
+
+Yakana, Vulpine Majesty
+
+Raynes, Mistformed Corsair
+
+Eiyo, the Aurelion Designed
+
+Sudden but Inevitable Betrayal
+
+Fang Scavenger
+
+Glimpse of the Beyond
+
+The Titans
+
+Abhorrent Amplifier
+
+DUPLICATE()
+
+They Came from Below
+
+Ill-Starred Compass
+
+Relentless Witness
+
+Spawn Spew
+
+Pursuit of the Haunted Tower
+
+Allure of the Infinite
+
+Spire of the End
+
+Contaminated Ruins
+
+Eroding Monument
+
+Contested District
+
+Infested Peaks
+
+Thauss, Zealot of Sothera
+
+The Abyss Stares Back
+
+Touch of the Dark Star
+
+Ritual of the Cosmic Oubliette
+
+Creak-of-Old-Wood
+
+Marvel
+
+Dreamgrove Cultivator
+
+Fear of Forgetting
+
+Mathilda's Fang
+
+Doomgraf Cacophony
+
+Anticausal Imitator
+
+The Immortal Faller
+
+Susurian Voidcaller
+
+Memorial Team Martyr
+
+Futures Unmade
+
+Promise of Infinity
+
+Father, the Dwarf in the Flask
+
+Gluttony the Voracious
+
+Ling Yao, Greed
+
+Lust the Laviscious
+
+Sloth the Indolent
+
+Immortal Legion
+
+Fuhrer King Bradley, Wrath
+
+Selim Bradley, Pride
+
+Envy the Jealous
+
+Philosopher's Stone
+
+Rakdos Stagewitch
+
+Duskmantle Operative
+
+Tithe Counter
+
+Undercity Rotkeeper
+
+Ordruun Vanguard
+
+Vigilant Lawkeeper
+
+Evolutionary Seeker
+
+Legion Corps
+
+Thought Extractor
+
+Shard of Extinction
+
+Burning-Tree Incandescent
+
+Storm Collector
+
+Carnarium Terror
+
+Conclave Harmonarch
+
+Cystic Biomancer
+
+Judge of Precepts
+
+Rubblebelt Seeker
+
+Steamblast Experimenter
+
+Seraph of the Empty Void
+
+Loxodon Greenwarden
+
+Chastise the Wicked
+
+Consult the Archives
+
+Clinging Haze
+
+Crackling Bolt
+
+Crushing Force
+
+Guild Member
+
+Golden Age
+
+Soldier
+
+Flame of Ardor
+
+
+VERSION 5 CHANGELOG
 ====================
 
 Zagreus Underworld Prince added.

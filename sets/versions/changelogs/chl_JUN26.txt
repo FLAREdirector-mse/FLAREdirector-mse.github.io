@@ -1,4 +1,14 @@
-﻿VERSION 37 CHANGELOG
+﻿VERSION 39 CHANGELOG
+====================
+
+No changes.
+
+VERSION 38 CHANGELOG
+====================
+
+No changes.
+
+VERSION 37 CHANGELOG
 ====================
 
 No changes.
