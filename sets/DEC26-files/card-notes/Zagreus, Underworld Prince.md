@@ -1,1 +1,0 @@
-![](https://flaredirector-mse.github.io/sets/DEC26-files/img/773.png)

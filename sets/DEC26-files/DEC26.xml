@@ -2581,7 +2581,7 @@ When Nihilar dies, you may pay {2}{U}{U}. If you do, restart the game, except yo
 		</card>
 		<card>
 			<name>Snow-Covered Command Tower</name>
-			<text>{T}: Add one mana of any color in your commander’s color identity.</text>
+			<text>{T}: Add one mana of any color in your commander&apos;s color identity.</text>
 			<set rarity="special" picurl="https://flaredirector-mse.github.io/sets/DEC26-files/img/142.png" num="966">DEC26</set>
 			<prop>
 				<layout>normal</layout>
@@ -2626,7 +2626,8 @@ When Nihilar dies, you may pay {2}{U}{U}. If you do, restart the game, except yo
 		<card>
 			<name>Aboyeur Abjurist</name>
 			<text>When this creature enters, create a Food token.
-Whenever you gain life, other creatures you control gain absorb X until end of turn, where X is the amount of life gained this way. (If a source would deal damage to them, prevent X of that damage. Multiple instances of absorb stack.)</text>
+Whenever you gain life, other creatures
+you control gain absorb X until end of turn, where X is the amount of life gained this way. (If a source would deal damage to them, prevent X of that damage. Multiple instances of absorb stack.)</text>
 			<set rarity="rare" picurl="https://flaredirector-mse.github.io/sets/DEC26-files/img/145.png" num="20">DEC26</set>
 			<prop>
 				<layout>normal</layout>
