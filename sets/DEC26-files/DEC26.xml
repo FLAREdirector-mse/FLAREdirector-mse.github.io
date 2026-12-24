@@ -2475,8 +2475,7 @@ Vanishing 2 (This token enters with two time counters on it. At the beginning of
 		<card>
 			<name>Spayr, Merchant of Esoterics</name>
 			<text>Lifelink
-{T}, Pay 2 life: Draft a common from Spayr&apos;s
-spellbook.
+{T}, Pay 2 life: Draft a common from Spayr&apos;s spellbook.
 {T}, Pay 4 life: Draft an uncommon from Spayr&apos;s spellbook.
 {T}, Pay 10 life: Draft a rare or mythic from Spayr&apos;s spellbook.</text>
 			<set rarity="mythic" picurl="https://flaredirector-mse.github.io/sets/DEC26-files/img/136.png" num="318">DEC26</set>
@@ -2548,9 +2547,7 @@ Whenever Noelle attacks, the next instant or sorcery spell you cast this turn ga
 		</card>
 		<card>
 			<name>Snowgrave</name>
-			<text>Tap target creature and put two stun counters on it. Then if there are four
-or more stun counters among creatures
-you don&apos;t control, destroy all creatures you don&apos;t control with counters on them.</text>
+			<text>Tap target creature and put two stun counters on it. Then if there are four or more stun counters among creatures you don&apos;t control, destroy all creatures you don&apos;t control with counters on them.</text>
 			<set rarity="rare" picurl="https://flaredirector-mse.github.io/sets/DEC26-files/img/140.png" num="102">DEC26</set>
 			<prop>
 				<layout>normal</layout>
@@ -2584,7 +2581,7 @@ When Nihilar dies, you may pay {2}{U}{U}. If you do, restart the game, except yo
 		</card>
 		<card>
 			<name>Snow-Covered Command Tower</name>
-			<text></text>
+			<text>{T}: Add one mana of any color in your commander’s color identity.</text>
 			<set rarity="special" picurl="https://flaredirector-mse.github.io/sets/DEC26-files/img/142.png" num="966">DEC26</set>
 			<prop>
 				<layout>normal</layout>
@@ -2629,9 +2626,7 @@ When Nihilar dies, you may pay {2}{U}{U}. If you do, restart the game, except yo
 		<card>
 			<name>Aboyeur Abjurist</name>
 			<text>When this creature enters, create a Food token.
-Whenever you gain life, other creatures
-you control gain absorb X until end of turn, where X is the amount of life gained this way. (If a source would deal damage to them, prevent X of that damage. Multiple instances
-of absorb stack.)</text>
+Whenever you gain life, other creatures you control gain absorb X until end of turn, where X is the amount of life gained this way. (If a source would deal damage to them, prevent X of that damage. Multiple instances of absorb stack.)</text>
 			<set rarity="rare" picurl="https://flaredirector-mse.github.io/sets/DEC26-files/img/145.png" num="20">DEC26</set>
 			<prop>
 				<layout>normal</layout>
